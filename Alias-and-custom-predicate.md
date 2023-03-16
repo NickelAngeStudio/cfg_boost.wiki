@@ -30,4 +30,4 @@ If you wanted to define something that (target x86_64 architecture, with sse4.2 
 Do NOT put aliases in aliases value. The result might be unexpected.
 
 ## 3. Predicate
-Custom predicate are used to define new compilation condition.
+Custom predicate are used to define new compilation condition. Rust contains multiple predefined predicate like '[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)', '[target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os)', '[Features](https://doc.rust-lang.org/cargo/reference/features.html#features)', etc...
