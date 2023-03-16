@@ -30,4 +30,13 @@ If you wanted to define something that (target x86_64 architecture, with sse4.2 
 Do NOT put aliases in aliases value. The result might be unexpected.
 
 ## 3. Predicate
-Custom predicate are used to define new compilation condition. Rust contains multiple predefined predicate like '[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)', '[target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os)', '[Features](https://doc.rust-lang.org/cargo/reference/features.html#features)', etc...
+Custom predicate are used to define new compilation condition. Rust contains multiple predefined predicate like `[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)`, `[target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os)`, `[Features](https://doc.rust-lang.org/cargo/reference/features.html#features)`, etc... Those default predicate are already taken in charge by default by target_cfg.
+
+If you wanted to create a new one, for example to target different console platform, you could use your own `platform` predicate like `#[cfg(platform = "iBox")]`.
+
+### 3.1 Syntax
+To add a new custom predicate, enter a new line in `config.toml` according to this format :
+> # target_cfg_predicate-{shortcut} = { value = "{predicate_name} = \"{}\"", force = true }.
+
+Shortcut can be as along as you want and must not contain any special characters. All default predicate are 2 characters long by convention.
+You must remove the brackets {}. The `force` parameters will overwrite other definition of that alias if `true`. The `predicate_name` must be proceeded by the equality `=` then brackets `{} between escape characters `\"`.
