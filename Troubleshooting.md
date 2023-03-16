@@ -1,5 +1,6 @@
 [1. Rust-analyzer panic when using custom aliases and/or types.](#ra_panic_cs)<br>
-[2. Inactive code isn't grayed out.](#inactive_code)
+[2. Inactive code isn't grayed out.](#inactive_code)<br>
+[3. Error `proc macro cfg_target not expanded: no proc macro dylib present`.](#dylib)
 
 
 #### <a name="ra_panic_cs">1. Rust-analyzer panic when using custom aliases and/or types.</a>
@@ -11,4 +12,11 @@
 
 #### <a name="inactive_code">2. Inactive code isn't grayed out.</a>
 
-No solution right now, this seems to be a `rust-analyzer` issue.
+* No solution right now, this seems to be a `rust-analyzer` issue.
+
+***
+
+#### <a name="dylib">3. Error `proc macro cfg_target not expanded: no proc macro dylib present`</a>
+
+* Usually happens when adding custom aliases and/or types and rust-analyzer failed to reload the [env] variables. The fastest way to fix it is to use rust-analyzer `Reload Workspace` function.
+
