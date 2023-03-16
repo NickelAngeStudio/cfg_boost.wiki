@@ -1,1 +1,1 @@
-_Sponsor me via [GitHub Sponsors](https://github.com/sponsors/NickelAngeStudio) to get your sponsor royalty tier._ :1st_place_medal:  
+_Sponsor me via [GitHub Sponsors](https://github.com/sponsors/NickelAngeStudio) to get your sponsor royalty tier._ :crown:  
