@@ -25,6 +25,6 @@
 
 #### <a name="e0658">4. Error[E0658]: #[doc(cfg)] is experimental.
 
-* This happens when the 2 installation steps were not done. See [Installation](Installation) here.
+* This happens when the 2 installation steps were not done. See [Installation](Getting-started#install) here.
 
 
