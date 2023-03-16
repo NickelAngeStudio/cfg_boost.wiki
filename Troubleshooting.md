@@ -1,6 +1,7 @@
 [1. Rust-analyzer panic when using custom aliases and/or types.](#ra_panic_cs)<br>
 [2. Inactive code isn't grayed out.](#inactive_code)<br>
 [3. Error `proc macro cfg_target not expanded: no proc macro dylib present`.](#dylib)
+[4. Error[E0658]: #[doc(cfg)] is experimental.](#e0658)
 
 
 #### <a name="ra_panic_cs">1. Rust-analyzer panic when using custom aliases and/or types.</a>
@@ -19,4 +20,11 @@
 #### <a name="dylib">3. Error `proc macro cfg_target not expanded: no proc macro dylib present`</a>
 
 * Usually happens when adding custom aliases and/or types and rust-analyzer failed to reload the [env] variables. The fastest way to fix it is to use rust-analyzer `Reload Workspace` function.
+
+***
+
+#### <a name="e0658">4. Error[E0658]: #[doc(cfg)] is experimental.
+
+* This happens when the 2 installation steps were not done. See [Installation](Installation) here.
+
 
