@@ -77,11 +77,9 @@ Once added, we could use our new predicate target `ibox` only :
 > }
 
 ## 4. Default config.toml
-This would be the default content of `.cargo/config.toml` : 
+This would be the content of `.cargo/config.toml` for default aliases and predicates (example only) : 
 > [env]<br>
-> ##############################<br>
-> #Default `target_cfg` aliases#<br>
-> ##############################<br>
+> #Default `target_cfg` aliases<br>
 > target_cfg-linux = { value = "linux:os", force = false }<br>
 > target_cfg-windows = { value = "windows:os", force = false }<br>
 > target_cfg-macos = { value = "macos:os", force = false }<br>
@@ -90,9 +88,7 @@ This would be the default content of `.cargo/config.toml` :
 > target_cfg-wasm = { value = "wasm:fm", force = false }<br>
 > target_cfg-desktop = { value = "linux:os | windows:os | macos:os", force = false }<br>
 > target_cfg-mobile = { value = "android:os | ios:os", force = false }<br><br>
-> ##########################################<br>
-> #Default `target_cfg` configuration types#<br>
-> ##########################################<br>
+> #Default `target_cfg` configuration types<br>
 > target_cfg_predicate-ar = { value = "target_arch = \"{}\"", force = true } <br>
 > target_cfg_predicate-tf = { value = "target_feature = "{}"", force = true }<br>
 > target_cfg_predicate-os = { value = "target_os = \"{}\"", force = true } <br>
