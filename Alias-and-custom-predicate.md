@@ -66,3 +66,6 @@ This is how all default predicate would be written in `config.toml` :
 > target_cfg_predicate-pn = { value = "panic = \"{}\"", force = true }<br><br>
 > **feature**<br>
 > target_cfg_predicate-ft = { value = "feature = \"{}\"", force = true }
+
+Our new `platform` predicate syntax would be : 
+> target_cfg_predicate-plt = { value = "platform = \"{}\"", force = true }
