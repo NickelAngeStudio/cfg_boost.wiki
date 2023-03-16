@@ -15,11 +15,19 @@ To add a new alias, enter a new line in `config.toml` according to this format :
 
 You must remove the brackets {}. The `force` parameters will overwrite other definition of that alias if `true`. The `alias` name cannot contains special characters. The `alias_value` must be written in target_cfg [syntax](Syntax).
 
-### Example
+### Examples
 
 The default `desktop` alias is : 
 > target_cfg-desktop = { value = "windows:os | linux:os | macos:os", force = false }
 
 While the default `mobile` alias is : 
 > target_cfg-mobile = { value = "android:os | ios:os", force = false }
+
+If you wanted to define something that (target x86_64 architecture, with sse4.2 feature, for windows and big endian) or linux : 
+> target_cfg-x64_or_linux = { value = "(x86_64:ar & sse4.2:tf & windows:os) | linux:os", force = false }
+
+### Warning
+Do NOT put aliases in aliases value. The result might be unexpected.
+
+## Type
 
