@@ -1,14 +1,14 @@
-[1. Rust-analyzer panic when using custom aliases and/or types.](#ra_panic_cs)
+[1. Rust-analyzer panic when using custom aliases and/or types.](#ra_panic_cs)<br>
+[2. Inactive code isn't grayed out.](#inactive_code)
 
-#### <a name="ra_panic_cs">Rust-analyzer panic when using custom aliases and/or types.</a>
+
+#### <a name="ra_panic_cs">1. Rust-analyzer panic when using custom aliases and/or types.</a>
 
 * Make sure the custom aliases and/or types are correctly written in `config.toml`.
 * Sometime [rust-analyzer](https://rust-analyzer.github.io/) doesn't load `config.toml` `[env]` variables before parsing macros. The fastest way to fix it is to use rust-analyzer `Reload Workspace` function.
 
 ***
 
-### Problem
-#### Inactive code isn't grayed out.
+#### <a name="inactive_code">2. Inactive code isn't grayed out.</a>
 
-### Solution
-None right now, this is a `rust-analyzer` issue.
+No solution right now, this seems to be a `rust-analyzer` issue.
