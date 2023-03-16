@@ -36,7 +36,33 @@ If you wanted to create a new one, for example to target different console platf
 
 ### 3.1 Syntax
 To add a new custom predicate, enter a new line in `config.toml` according to this format :
-> # target_cfg_predicate-{shortcut} = { value = "{predicate_name} = \"{}\"", force = true }.
+> target_cfg_predicate-{shortcut} = { value = "{predicate_name} = \"{}\"", force = true }.
 
 Shortcut can be as along as you want and must not contain any special characters. All default predicate are 2 characters long by convention.
-You must remove the brackets {}. The `force` parameters will overwrite other definition of that alias if `true`. The `predicate_name` must be proceeded by the equality `=` then brackets `{} between escape characters `\"`.
+You must remove the brackets {}. The `force` parameters will overwrite other definition of that alias if `true`. The `predicate_name` must be proceeded by the equality `=` then brackets `{}` between escape characters `\"`.
+
+### 3.2 Example(s)
+
+This is how all default predicate would be written in `config.toml` : 
+> **target_arch**<br>
+> target_cfg_predicate-ar = { value = "target_arch = \"{}\"", force = true }<br><br>
+> **target_feature**<br><br>
+> target_cfg_predicate-tf = { value = "target_feature = \"{}\"", force = true }<br><br>
+> **target_os**<br>
+> target_cfg_predicate-os = { value = "target_os = \"{}\"", force = true }<br><br>
+> **target_family**<br>
+> target_cfg_predicate-fm = { value = "target_family = \"{}\"", force = true }<br><br>
+> **target_env**<br>
+> target_cfg_predicate-ev = { value = "target_env = \"{}\"", force = true }<br><br>
+> **target_endian**<br>
+> target_cfg_predicate-ed = { value = "target_endian = \"{}\"", force = true }<br><br>
+> **target_pointer_width**<br>
+> target_cfg_predicate-pw = { value = "target_pointer_width = \"{}\"", force = true }<br><br>
+> **target_vendor**<br>
+> target_cfg_predicate-vn = { value = "target_vendor = \"{}\"", force = true }<br><br>
+> **target_has_atomic**<br>
+> target_cfg_predicate-at = { value = "target_has_atomic = \"{}\"", force = true } <br><br>
+> **panic**<br>
+> target_cfg_predicate-pn = { value = "panic = \"{}\"", force = true }<br><br>
+> **feature**<br>
+> target_cfg_predicate-ft = { value = "feature = \"{}\"", force = true }
