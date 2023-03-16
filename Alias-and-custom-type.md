@@ -1,6 +1,6 @@
 ## config.toml
 Alias and custom type are defined in the [config.toml](https://doc.rust-lang.org/cargo/reference/config.html).<br>
-_**Not to be confounded with Cargo.toml!**_
+_**Not to be confused with Cargo.toml!**_
 
 
 It is highly recommended to use `.cargo/config.toml` at the root of your project since it is bundled with your package.<br>If the file is missing, create the `.cargo` folder at the root of your project then create a blank `config.toml` file containing : 
