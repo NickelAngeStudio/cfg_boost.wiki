@@ -7,7 +7,7 @@ It is highly recommended to use `.cargo/config.toml` at the root of your project
 > [env]<br><br>
 
 ## 2. Alias
-Alias are used to simplify multiple configuration target.
+Alias are used as shortcut to simplify multiple configuration predicate.
 
 ### 2.1 Syntax
 To add a new alias, enter a new line in `config.toml` according to this format : 
