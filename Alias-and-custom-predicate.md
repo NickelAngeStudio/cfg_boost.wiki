@@ -75,3 +75,32 @@ Once added, we could use our new predicate target `ibox` only :
 > pub fn ibox_tag() {<br>
 > &ensp;&ensp;&ensp;&ensp;println!("iBox exclusive!");<br>
 > }
+
+## 4. Default config.toml
+This would be the default content of `.cargo/config.toml` : 
+> [env]<br>
+> ##############################<br>
+> #Default `target_cfg` aliases#<br>
+> ##############################<br>
+> target_cfg-linux = { value = "linux:os", force = false }<br>
+> target_cfg-windows = { value = "windows:os", force = false }<br>
+> target_cfg-macos = { value = "macos:os", force = false }<br>
+> target_cfg-android = { value = "android:os", force = false }<br>
+> target_cfg-ios = { value = "ios:os", force = false }<br>
+> target_cfg-wasm = { value = "wasm:fm", force = false }<br>
+> target_cfg-desktop = { value = "linux:os | windows:os | macos:os", force = false }<br>
+> target_cfg-mobile = { value = "android:os | ios:os", force = false }<br><br>
+> ##########################################<br>
+> #Default `target_cfg` configuration types#<br>
+> ##########################################<br>
+> target_cfg_predicate-ar = { value = "target_arch = \"{}\"", force = true } <br>
+> target_cfg_predicate-tf = { value = "target_feature = "{}"", force = true }<br>
+> target_cfg_predicate-os = { value = "target_os = \"{}\"", force = true } <br>
+> target_cfg_predicate-fm = { value = "target_family = \"{}\"", force = true } <br>
+> target_cfg_predicate-ev = { value = "target_env = \"{}\"", force = true } <br>
+> target_cfg_predicate-ed = { value = "target_endian = \"{}\"", force = true } <br>
+> target_cfg_predicate-pw = { value = "target_pointer_width = \"{}\"", force = true } <br>
+> target_cfg_predicate-vn = { value = "target_vendor = \"{}\"", force = true } <br>
+> target_cfg_predicate-at = { value = "target_has_atomic = \"{}\"", force = true } <br>
+> target_cfg_predicate-pn = { value = "panic = \"{}\"", force = true }<br>
+> target_cfg_predicate-ft = { value = "feature = \"{}\"", force = true }<br>
