@@ -32,7 +32,7 @@ Do NOT put aliases in aliases value. The result might be unexpected.
 ## 3. Predicate
 Custom predicate are used to define new compilation condition. Rust contains multiple predefined predicate like `[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)`, `[target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os)`, `[Features](https://doc.rust-lang.org/cargo/reference/features.html#features)`, etc... Those default predicate are already taken in charge by default by target_cfg.
 
-If you wanted to create a new one, for example to target different console platform, you could use your own `platform` predicate like `#[cfg(platform = "iBox")]`.
+If you wanted to create a new one, for example to target different console platform, you could use your own `platform` predicate like `#[cfg(platform = "ibox")]`.
 
 ### 3.1 Syntax
 To add a new custom predicate, enter a new line in `config.toml` according to this format :
@@ -69,3 +69,9 @@ This is how all default predicate would be written in `config.toml` :
 
 Our new `platform` predicate syntax would be : 
 > target_cfg_predicate-plt = { value = "platform = \"{}\"", force = true }
+
+Once added, we could use our new predicate like that to target that platform only : 
+> #[cfg_target(ibox:plt)]<br>
+> pub fn ibox_tag() {<br>
+> &ensp;&ensp;&ensp;&ensp;println!("iBox exclusive!");<br>
+> }
