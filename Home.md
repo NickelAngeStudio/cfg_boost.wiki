@@ -1,12 +1,12 @@
 target_cfg!
 
-### 1. Getting started
+### [1. Getting started](https://github.com/NickelAngeStudio/target_cfg/wiki/Getting-started)
 
-### 2. Syntax
+### [2. Syntax](https://github.com/NickelAngeStudio/target_cfg/wiki/Syntax)
 
-### 3. Alias and custom predicate
+### [3. Alias and custom predicate](https://github.com/NickelAngeStudio/target_cfg/wiki/Alias-and-custom-predicate)
 
-### 4. Troubleshooting
+### [4. Troubleshooting](https://github.com/NickelAngeStudio/target_cfg/wiki/Troubleshooting)
 
-### [Sponsors](https://github.com/NickelAngeStudio/target_cfg/wiki/Sponsors)
+### [5. Sponsors](https://github.com/NickelAngeStudio/target_cfg/wiki/Sponsors)
 :crown: _Sponsor me via [GitHub Sponsors](https://github.com/sponsors/NickelAngeStudio) to get your sponsor royalty tier._ :crown:  
