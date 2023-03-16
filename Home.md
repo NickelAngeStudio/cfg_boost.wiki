@@ -1,4 +1,5 @@
-The target_cfg! crate provides 2 procedural macros to simplify your conditional configurations. As bonus, it also provides extra documentation tag for depedencies. 
+The target_cfg! crate provides 2 procedural macros to simplify your conditional configurations. As bonus, it also provides extra documentation tag for dependencies as you see in Rust doc.rs : 
+![Dependencies tags](https://raw.githubusercontent.com/NickelAngeStudio/target_cfg/main/dep_tag.png)
 
 ### [1. Getting started](https://github.com/NickelAngeStudio/target_cfg/wiki/Getting-started)
 
