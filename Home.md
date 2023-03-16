@@ -1,4 +1,4 @@
-The target_cfg! crate provides 2 procedural macros to simplify your conditional configurations.
+The target_cfg! crate provides 2 procedural macros to simplify your conditional configurations. As bonus, it also provides extra documentation tag for depedencies. 
 
 ### [1. Getting started](https://github.com/NickelAngeStudio/target_cfg/wiki/Getting-started)
 
