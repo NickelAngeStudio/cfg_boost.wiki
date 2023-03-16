@@ -1,4 +1,3 @@
-# Troubleshooting
 [1. Rust-analyzer panic when using custom aliases and/or types.](#ra_panic_cs)
 
 ### Problem
