@@ -70,7 +70,7 @@ This is how all default predicate would be written in `config.toml` :
 Our new `platform` predicate syntax would be : 
 > target_cfg_predicate-plt = { value = "platform = \"{}\"", force = true }
 
-Once added, we could use our new predicate like that to target that platform only : 
+Once added, we could use our new predicate target `ibox` only : 
 > #[cfg_target(ibox:plt)]<br>
 > pub fn ibox_tag() {<br>
 > &ensp;&ensp;&ensp;&ensp;println!("iBox exclusive!");<br>
