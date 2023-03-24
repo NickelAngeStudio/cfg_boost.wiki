@@ -11,7 +11,7 @@ Multiple modifiers are separated by comma `,`.
 ### 1.2. List
 |    | Name             | Description                                                                                                                                                                                 |  Default |
 |----|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|
-| @  | Debug            |                                                                                                                                                                                             | Disabled |
+| @  | Debug            | target_cfg! macro will only be enabled during Debug.                                                                                                                                        | Disabled |
 | ?  | Doc              | Enable documentation of elements in branches.                                                                                                                                               |  Enabled |
 | #  | Print            | Make target_cfg! panic! with details.                                                                                                                                                       | Disabled |
 | $  | Guard            | Guard panic! when `*` branch modifier are compiled at release.                                                                                                                              |  Enabled |
