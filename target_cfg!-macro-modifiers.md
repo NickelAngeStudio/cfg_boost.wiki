@@ -6,8 +6,7 @@ target_cfg! macro modifiers are added at the beginning of the macro, between bra
 
 Multiple modifiers are separated by comma `,`.
 
-## 2. List
-|    | Name             | Description                                                                                                                                                                                 |  Default |
+## 2. Modifiers list                                                                                                                                                                        |  Default |
 |----|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|
 | @  | Debug            | target_cfg! macro will only be enabled during Debug.                                                                                                                                        | Disabled |
 | ?  | Doc              | Enable documentation of elements in branches.                                                                                                                                               |  Enabled |
