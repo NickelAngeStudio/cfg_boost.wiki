@@ -8,4 +8,4 @@ The target_cfg! crate provides 2 procedural macros to simplify your conditional 
 ### [4. Troubleshooting](https://github.com/NickelAngeStudio/target_cfg/wiki/Troubleshooting)
 
 ### [5. Sponsors](https://github.com/NickelAngeStudio/target_cfg/wiki/Sponsors)
-:crown: _Sponsor me via [GitHub Sponsors](https://github.com/sponsors/NickelAngeStudio) to get your sponsor royalty tier._ :crown:  
+:crown: _Sponsor me via [GitHub Sponsors](https://github.com/sponsors/NickelAngeStudio) and get your sponsor royalty tier._ :crown:  
