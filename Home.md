@@ -17,10 +17,10 @@ Revamped syntax and macros to easily manage all #[cfg] parameters in one package
 ### [5. Documentation](Documentation)
 > Show me the papers!
 
-### [6. Examples](Examples)
+### [:mortar_board: Examples](Examples)
 > Show me them examples!
 
-### [7. Troubleshooting](Troubleshooting)
+### [:exclamation: Troubleshooting](Troubleshooting)
 > Help me, maybe!
 
 ### [:speech_balloon: Discussion](https://github.com/NickelAngeStudio/cfg_boost/discussions)
