@@ -104,7 +104,8 @@ cfg_boost only uses stable features thus can be compile via the Rust stable tool
 * Integration tested (see `tests/rs`) and stress tested! (via `bash cfg_boost_tests.sh -s`)
 * Customize your own predicates.
 * Documentation friendly [(all arms allow documentation by default)](TODO_LINK).
-* 
+* Follow Rust [Hygiene](https://doc.rust-lang.org/reference/macros-by-example.html#hygiene)
+* are you still reading this? [Get started and discover them all!](https://github.com/NickelAngeStudio/cfg_boost/wiki/Getting-started)
 
 
 
