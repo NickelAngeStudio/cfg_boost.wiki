@@ -56,9 +56,14 @@ target_cfg!{
 ```
 
 ## :four: Performance
-Really low compile time cost. > Link to performance
-No runtime cost.
+No runtime cost, everything is handled during compilation.
 
+Low compilation overhead. Nothing is free, but impact is minimal :
+![Overhead](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/cost.png?raw=true)
+<br>Performance test can be found (and executed Linux-only) in code `tests` folder via
+```
+bash cfg_boost_tests.sh -p
+```
 
 ## :five: Automatic docs.rs dependencies tag (see getting started).
 
