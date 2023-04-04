@@ -11,8 +11,8 @@ Tell me how to get it!
 ### [3. Syntax](Syntax)
 Tell me how it work!
 
-### [4. Alias and custom predicate](Alias-and-custom-predicate)
-Tell me how to customize!
+### [4. Customization](Customization)
+Tell me how to customize to my taste!
 
 ### [5. Documentation](Documentation)
 Tell me how cfg_boost help with documentation!
