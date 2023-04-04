@@ -76,7 +76,11 @@ Want those dependency tag without the extra meta code? [Click here to see how](T
 ## :seven: Customizable
 
 
-## :eight: Syntax-error system
+## :eight: Syntax verification
+
+
+## :nine: Stable toolchain compatibility
+cfg_boost only uses stable features thus can be compile via the Rust stable toolchain.
 
 
 
