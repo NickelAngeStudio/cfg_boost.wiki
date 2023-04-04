@@ -8,7 +8,7 @@ Revamped syntax and macros to easily manage all #[cfg] parameters in one package
 ### [2. Getting started](Getting-started)
 > Tell me how to get it!
 
-### [3. Modus operandi](Modus-operandi)
+### [3. Syntax](Syntax)
 > Tell me how it work!
 
 ### [4. Customization](Customization)
