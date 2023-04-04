@@ -65,8 +65,11 @@ Low compilation overhead. Nothing is free, but impact is minimal :
 bash cfg_boost_tests.sh -p
 ```
 
-## :five: Automatic docs.rs dependencies tag (see getting started).
+## :five: Automatic docs.rs dependency tag
+Want to generate those dependency tag without the extra meta code?
+![Tag](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/tag.png?raw=true)
 
+The meta code is added automatically after those steps.
 
 ## :six: Aliases
 
