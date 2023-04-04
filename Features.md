@@ -66,10 +66,9 @@ bash cfg_boost_tests.sh -p
 ```
 
 ## :five: Automatic docs.rs dependency tag
-Want to generate those dependency tag without the extra meta code?
+Want to generate those dependency tag without the extra meta code? [The meta code is added automatically after those steps.](TODO_LINK)
 ![Tag](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/tag.png?raw=true)
 
-The meta code is added automatically after those steps.
 
 ## :six: Aliases
 
