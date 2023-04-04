@@ -12,6 +12,8 @@ The target_cfg! crate provides 2 procedural macros to simplify your conditional 
 
 ### [4. Alias and custom predicate](Alias-and-custom-predicate)
 
-### [5. Documentation](documentation)
+### [5. Documentation](Documentation)
 
-### [4. Troubleshooting](Troubleshooting)
+### [6. Examples](Examples)
+
+### [7. Troubleshooting](Troubleshooting)
