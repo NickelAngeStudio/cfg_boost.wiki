@@ -100,6 +100,12 @@ Syntax is verified and error are reported.
 ## :nine: Stable toolchain compatibility
 cfg_boost only uses stable features thus can be compile via the Rust stable toolchain.
 
+## :keycap_ten: And more!
+* Integration tested (see `tests/rs`) and stress tested! (via `bash cfg_boost_tests.sh -s`)
+* Customize your own predicates.
+* Documentation friendly [(all arms allow documentation by default)](TODO_LINK).
+* 
+
 
 
 
