@@ -22,3 +22,6 @@ Show me them examples!
 
 ### [7. Troubleshooting](Troubleshooting)
 Help me!
+
+### [8. Discussion](https://github.com/NickelAngeStudio/cfg_boost/discussions)
+Talk to me!
