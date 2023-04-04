@@ -83,7 +83,16 @@ cfg_boost contains 11 aliases to simplify long conditional configuration. [See t
 >```
 
 ## :seven: Customizable
+Create your own aliases! [See here!](TODO_LINK)
 
+>This
+>```
+>all(unix, target_pointer_width = "32")
+>```
+>could be an your own alias like this
+>```
+>unix32
+>```
 
 ## :eight: Syntax verification
 Syntax is verified and error are reported via `panic!` messages.
