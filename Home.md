@@ -1,9 +1,12 @@
 # cfg_boost Wiki
 
 The target_cfg! crate provides 2 procedural macros to simplify your conditional configurations. As bonus, it also provides extra documentation tag for dependencies as seen [here](https://raw.githubusercontent.com/NickelAngeStudio/target_cfg/main/dep_tag.png). 
-### [1. Getting started](https://github.com/NickelAngeStudio/target_cfg/wiki/Getting-started)
 
 ### [2. Features](https://github.com/NickelAngeStudio/cfg_boost/wiki/Features)
+
+### [1. Getting started](https://github.com/NickelAngeStudio/target_cfg/wiki/Getting-started)
+
+
 
 ### [2. Syntax](https://github.com/NickelAngeStudio/target_cfg/wiki/Syntax)
 
