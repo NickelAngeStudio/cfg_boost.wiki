@@ -58,7 +58,7 @@ target_cfg!{
 ## :four: Performance
 :heavy_check_mark: No runtime cost, everything is handled during compilation.
 
-:large_orange_diamond: Minimal compilation overhead : 
+:hourglass: Minimal compilation overhead : <br>
 ![Overhead](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/cost.png?raw=true)
 <br>Performance test can be found (and executed Linux-only) in code `tests` folder via
 ```
@@ -102,9 +102,9 @@ cfg_boost only uses stable features thus can be compile via the Rust stable tool
 
 ## :keycap_ten: And more!
 * Integration tested (see `tests/rs`) and stress tested! (via `bash cfg_boost_tests.sh -s`)
-* Customize your own predicates.
-* Documentation friendly [(all arms allow documentation by default)](TODO_LINK).
-* Follow Rust [Hygiene](https://doc.rust-lang.org/reference/macros-by-example.html#hygiene)
+* [Customize your own predicates](TODO_LINK).
+* [Documentation friendly](TODO_LINK).
+* Follow Rust [Hygiene](https://doc.rust-lang.org/reference/macros-by-example.html#hygiene).
 * Are you still reading this? [Get started and discover them all!](https://github.com/NickelAngeStudio/cfg_boost/wiki/Getting-started)
 
 
