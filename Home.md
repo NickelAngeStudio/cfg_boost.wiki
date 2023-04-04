@@ -5,7 +5,7 @@ Revamped syntax and macros to easily manage all #[cfg] parameters in one package
 ### [:1st_place_medal: Features](Features)
 > Show me what it got!
 
-### [2. Getting started](Getting-started)
+### [:arrow_forward: Getting started](Getting-started)
 > Show me how to get it!
 
 ### [3. Syntax](Syntax)
@@ -23,5 +23,5 @@ Revamped syntax and macros to easily manage all #[cfg] parameters in one package
 ### [7. Troubleshooting](Troubleshooting)
 > Help me, maybe!
 
-### [8. Discussion](https://github.com/NickelAngeStudio/cfg_boost/discussions)
+### [:speech_balloon: Discussion](https://github.com/NickelAngeStudio/cfg_boost/discussions)
 > Answer me!... please...
