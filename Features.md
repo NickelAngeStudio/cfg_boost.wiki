@@ -1,4 +1,4 @@
-### Simplified syntax
+## :heavy_plus_sign:  Simplified syntax
 cfg_boost uses a simplified predicate syntax with `! (not)`, `& (and)`, `| (or)` and parenthesis.
 
 >This
@@ -10,7 +10,7 @@ cfg_boost uses a simplified predicate syntax with `! (not)`, `& (and)`, `| (or)`
 >!vulkan:ft & (windows:os | android:os)
 >```
 
-### Arm-like matching system.
+## :heavy_plus_sign: Arm-like matching system.
 cfg_boost proc macros uses syntax similar to Rust [match](https://doc.rust-lang.org/rust-by-example/flow_control/match.html) 
 
 ```
@@ -35,6 +35,25 @@ pub fn foo() -> usize {
 ```
 
 ### Multiple items per arm
+
+No need to repeat yourself, you can pack an arm as much as you want.
+```
+target_cfg!{
+    windows:os => {
+        /// Fn foo doc
+        pub fn foo() {}
+
+        #[doc(hidden)]
+        mod footo { }
+
+        pub struct foorer {}
+        pub enum foorest {}
+
+        [... imagine 1000 others items here...]
+    },
+
+}
+```
 
 ### Aliases
 
