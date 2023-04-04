@@ -1,4 +1,6 @@
-#### Simplified syntax. > Link to syntax
+#### Simplified syntax
+
+
 
 #### Arm-like matching system > Link to target_cfg!
 
