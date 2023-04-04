@@ -95,7 +95,7 @@ Create your own aliases! [See here!](TODO_LINK)
 >```
 
 ## :eight: Syntax verification
-Syntax is verified and error are reported via `panic!` messages.
+Syntax is verified and error are reported.
 
 ## :nine: Stable toolchain compatibility
 cfg_boost only uses stable features thus can be compile via the Rust stable toolchain.
