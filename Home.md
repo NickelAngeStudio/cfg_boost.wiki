@@ -6,5 +6,3 @@ The target_cfg! crate provides 2 procedural macros to simplify your conditional 
 ### [3. Alias and custom predicate](https://github.com/NickelAngeStudio/target_cfg/wiki/Alias-and-custom-predicate)
 
 ### [4. Troubleshooting](https://github.com/NickelAngeStudio/target_cfg/wiki/Troubleshooting)
-
-### [5. Sponsors](https://github.com/NickelAngeStudio/target_cfg/wiki/Sponsors)
