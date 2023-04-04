@@ -21,7 +21,7 @@ Tell me how cfg_boost help with documentation!
 Show me them examples!
 
 ### [7. Troubleshooting](Troubleshooting)
-Help me!
+Help me, maybe!
 
 ### [8. Discussion](https://github.com/NickelAngeStudio/cfg_boost/discussions)
 Talk to me!
