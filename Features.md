@@ -71,13 +71,22 @@ Want those dependency tag without the extra meta code? [Click here to see how](T
 
 
 ## :six: Aliases
+cfg_boost contains 11 aliases to simplify long conditional configuration. [See the list here](TODO_LINK)
 
+>This
+>```
+>any(target_os = "windows", target_os = "linux", target_os = "macos")
+>```
+>has an alias like this
+>```
+>desktop
+>```
 
 ## :seven: Customizable
 
 
 ## :eight: Syntax verification
-
+Syntax is verified and error are reported via `panic!` messages.
 
 ## :nine: Stable toolchain compatibility
 cfg_boost only uses stable features thus can be compile via the Rust stable toolchain.
