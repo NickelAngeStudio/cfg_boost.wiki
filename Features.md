@@ -5,13 +5,13 @@ cfg_boost uses a simplified predicate syntax with `! (not)`, `& (and)`, `| (or)`
 >```
 >all(not(features = "vulkan"), any(target_os = "windows", target_os = "android"))
 >```
->become
+>becomes
 >```
 >!vulkan:ft & (windows:os | android:os)
 >```
 
 ## :two: Arm-like matching system.
-cfg_boost proc macros uses syntax similar to Rust [match](https://doc.rust-lang.org/rust-by-example/flow_control/match.html).
+cfg_boost proc macro uses pattern syntax similar to Rust [match](https://doc.rust-lang.org/rust-by-example/flow_control/match.html).
 
 ```
 // target_cfg! is used for declaration
@@ -56,9 +56,9 @@ target_cfg!{
 ```
 
 ## :four: Performance
-No runtime cost, everything is handled during compilation.
+:heavy_check_mark: No runtime cost, everything is handled during compilation.
 
-Low compilation overhead. Nothing is free, but impact is minimal :
+:large_orange_diamond: Minimal compilation overhead : 
 ![Overhead](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/cost.png?raw=true)
 <br>Performance test can be found (and executed Linux-only) in code `tests` folder via
 ```
