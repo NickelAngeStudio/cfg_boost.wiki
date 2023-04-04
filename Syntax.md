@@ -1,4 +1,4 @@
-# New syntax
+# Simplified
 
 
 # target_cfg!
