@@ -1,2 +1,1 @@
-### :crown: _Sponsor me via [GitHub Sponsors](https://github.com/sponsors/NickelAngeStudio) and get your sponsor royalty tier._ :crown:  
-<iframe src="https://github.com/sponsors/NickelAngeStudio/card" title="Sponsor NickelAngeStudio" height="225" width="600" style="border: 0;"></iframe>
+### :crown: _Sponsor me via [GitHub Sponsors](https://github.com/sponsors/NickelAngeStudio) and get your sponsor royalty tier._ :crown: 
