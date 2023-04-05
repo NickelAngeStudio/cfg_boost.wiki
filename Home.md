@@ -3,7 +3,7 @@
 Revamped syntax and macros to easily manage all #[cfg] parameters in one package.
 
 ### [1. Features](Features)
-> Show me what it got!
+> Show me what you got!
 
 ### [2. Getting started](Getting-started)
 > Show me how to get it!
