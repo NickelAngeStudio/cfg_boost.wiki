@@ -60,7 +60,7 @@ target_cfg!{
 
 :hourglass: Minimal compilation overhead : <br>
 ![Overhead](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/cost.png?raw=true)
-<br>Performance test can be found (and executed Linux-only) in code `tests` folder via
+<br>Performance test can be found `(and executed Linux-only)` in code `tests` folder via
 ```
 bash cfg_boost_tests.sh -p
 ```
