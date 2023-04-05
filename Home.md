@@ -2,10 +2,10 @@
 
 Revamped syntax and macros to easily manage all #[cfg] parameters in one package.
 
-### [:1st_place_medal: Features](Features)
+### [1. Features](Features)
 > Show me what it got!
 
-### [:arrow_forward: Getting started](Getting-started)
+### [2. Getting started](Getting-started)
 > Show me how to get it!
 
 ### [3. Syntax](Syntax)
@@ -17,11 +17,11 @@ Revamped syntax and macros to easily manage all #[cfg] parameters in one package
 ### [5. Documentation](Documentation)
 > Show me the papers!
 
-### [:mortar_board: Examples](Examples)
+### [6. Examples](Examples)
 > Show me them examples!
 
-### [:exclamation: Troubleshooting](Troubleshooting)
+### [7. Troubleshooting](Troubleshooting)
 > Help me, maybe!
 
-### [:speech_balloon: Discussion](https://github.com/NickelAngeStudio/cfg_boost/discussions)
+### [8. Discussion](https://github.com/NickelAngeStudio/cfg_boost/discussions)
 > Answer me!... please...
