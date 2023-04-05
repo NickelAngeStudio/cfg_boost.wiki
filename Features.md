@@ -66,7 +66,7 @@ bash cfg_boost_tests.sh -p
 ```
 
 ## :five: Automatic docs.rs dependency tag
-Want those dependency tag without the extra meta code? [Click here to see how](TODO_LINK)
+Want those dependency tag without the extra meta code? [Click here to see how](Documentation)
 ![Tag](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/tag.png?raw=true)
 
 
