@@ -20,8 +20,11 @@ Revamped syntax and macros to easily manage all #[cfg] parameters in one package
 ### [6. Examples](Examples)
 > Show me them examples!
 
-### [7. Troubleshooting](Troubleshooting)
+### [7. Cheat sheet](Cheat-sheet)
+> Show me how to cheat!
+
+### [8. Troubleshooting](Troubleshooting)
 > Help me, maybe!
 
-### [8. Discussion](https://github.com/NickelAngeStudio/cfg_boost/discussions)
+### [9. Discussion](https://github.com/NickelAngeStudio/cfg_boost/discussions)
 > Answer me!... please...
