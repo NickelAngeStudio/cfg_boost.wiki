@@ -58,12 +58,7 @@ target_cfg!{
 ## :four: Performance
 :heavy_check_mark: No runtime cost, everything is handled during compilation.
 
-:hourglass: Minimal compilation overhead : <br>
-![Overhead](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/cost.png?raw=true)
-<br>Performance test can be found `(and executed Linux-only)` in code `tests` folder via
-```
-bash cfg_boost_tests.sh -p
-```
+:hourglass: Minimal compilation overhead.
 
 ## :five: Automatic docs.rs dependency tag
 Want those dependency tag without the extra meta code? [Click here to see how](Documentation)
