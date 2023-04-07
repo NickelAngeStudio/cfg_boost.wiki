@@ -59,6 +59,7 @@ target_cfg!{
 :heavy_check_mark: No runtime cost, everything is handled during compilation.
 
 :hourglass: Minimal compilation overhead.
+>[![ubuntu-performance](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/ubuntu-performance.yml/badge.svg)](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/ubuntu-performance.yml)
 
 ## :five: Automatic docs.rs dependency tag
 Want those dependency tag without the extra meta code? [Click here to see how](Documentation)
