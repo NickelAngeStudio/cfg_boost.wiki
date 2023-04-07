@@ -13,8 +13,19 @@
 
 #### <a name="inactive_code">2. Inactive code isn't grayed out.</a>
 
-* No solution right now, this seems to be a `rust-analyzer` issue.
+* No solution right now, this seems to be a `rust-analyzer` issue that doesn't reprocess proc macro tokenstream.
+```
+// Even this doesn't dim inactive code
+#[proc_macro]
+pub fn test_cfg(item: TokenStream) -> TokenStream { item }
 
+test_cfg!{
+    #[cfg(target_os="foo")]
+    pub fn foo(){
+
+    }
+}
+```
 ***
 
 #### <a name="dylib">3. Error `proc macro cfg_target not expanded: no proc macro dylib present`</a>
