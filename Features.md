@@ -97,7 +97,8 @@ Syntax is verified and error are reported.
 cfg_boost only uses stable features thus can be compile via the Rust stable toolchain.
 
 ## :keycap_ten: And more!
-* Integration tested (see `tests/rs`) and stress tested! (via `bash cfg_boost_tests.sh -s`)
+* Integration tested! [![cfg_boost-integration](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-integration.yml/badge.svg)](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-integration.yml) 
+* Stress tested! [![cfg_boost-stress](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-stress.yml/badge.svg)](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-stress.yml)
 * [Legacy syntax support.](Syntax)
 * [Customize your own predicates](TODO_LINK).
 * [Documentation friendly](TODO_LINK).
