@@ -86,14 +86,14 @@ meta_cfg is an attribute proc macro and work exactly like [cfg](https://doc.rust
 Below is the list of predefined aliases with their respective value.
 | Alias   | Value                             |
 |---------|-----------------------------------|
-| linux   | linux:os                          |
-| unix    | unix:_                            |
-| windows | windows:_                         |
-| macos   | macos:os                          |
-| android | android:os                        |
-| ios     | ios:os                            |
-| wasm    | wasm:_                            |
-| doc     | doc:_                             |
-| test    | test:_                            |
-| desktop | linux:os \| windows:_ \| macos:os |
-| mobile  | android:os \| ios:os              |
+| **linux**   | _linux:os_                          |
+| **unix**    | _unix:__                            |
+| **windows** | _windows:__                         |
+| **macos**   | _macos:os_                          |
+| **android** | _android:os_                        |
+| **ios**     | _ios:os_                            |
+| **wasm**    | _wasm:__                            |
+| **doc**     | _doc:__                             |
+| **test**    | _test:__                            |
+| **desktop** | _linux:os \| windows:_ \| macos:os_ |
+| **mobile**  | _android:os \| ios:os_              |
