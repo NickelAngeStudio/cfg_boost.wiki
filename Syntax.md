@@ -14,6 +14,7 @@ becomes
 **Notes:** 
 * `x86:ar` is a predicate shortcut. `ar` means `target_architecture` while `x86` is the value targeted. You can get a list of predefined shortcut [here](TODO_LINK).
 * `windows` is an alias. Aliases don't have predicate shortcuts. You can get a list of predefined aliases [here](TODO_LINK).
+* Negation `!` can also be used before parenthesis `()`. Ex. : `windows | !(x86:ar | myfeature:ft)` is valid.
 
 ## Legacy
 You can also use legacy syntax instead of simplified syntax. The `#[cfg()]` part is mandatory.
