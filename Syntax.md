@@ -12,7 +12,7 @@ becomes
 !windows & x86:ar & myfeature:ft
 ```
 **Notes:** 
-* `x86:ar` is a predicate shortcut. `ar` means `target_architecture` while `x86`is the value targeted. You can get a list of predefined shortcut [here](TODO_LINK).
+* `x86:ar` is a predicate shortcut. `ar` means `target_architecture` while `x86` is the value targeted. You can get a list of predefined shortcut [here](TODO_LINK).
 * `windows` is an alias. Aliases don't have predicate shortcuts. You can get a list of predefined aliases [here](TODO_LINK).
 
 ## Legacy
