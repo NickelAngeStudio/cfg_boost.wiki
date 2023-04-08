@@ -17,6 +17,7 @@ You can also use legacy syntax instead of simplified syntax. The `#[cfg()]` part
 
 ## Macros
 ### target_cfg!
+This macro is used exclusively in the declaration zone of your code. It will `panic!` if used inside a function. Contrary to `match_cfg!`, any matching arm WILL be included and not all cases are covered with a `wildcard(_)`.
 
 ### match_cfg!
 
