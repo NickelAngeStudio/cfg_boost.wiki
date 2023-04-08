@@ -5,5 +5,14 @@ cargo add cfg_boost
 ```
 
 ## <a name="setup">:two: Documentation dependency tags</a>
-To get those :
-![Tag](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/tag.png?raw=true)
+To get them tags, you first need to copy-paste those at the end of your Cargo.toml:
+```
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
+```
+
+then add this to your lib.rs and/or main.rs
+```
+#![cfg_attr(docsrs, feature(doc_cfg))]
+```
