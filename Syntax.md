@@ -97,3 +97,5 @@ Below is the list of predefined aliases with their respective value.
 | **test**    | _test:__                            |
 | **desktop** | _linux:os \| windows:_ \| macos:os_ |
 | **mobile**  | _android:os \| ios:os_              |
+
+You can also define your own aliases. [See here](TODO_LINK)
