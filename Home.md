@@ -30,4 +30,4 @@ Revamped syntax and macros to easily manage all #[cfg] parameters in one package
 > Answer me!... please...
 
 ### [:keycap_ten: Sponsors](Sponsors)
-> Show me the heroes that make it happen!
+> Show me the true heroes!
