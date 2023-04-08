@@ -85,18 +85,18 @@ meta_cfg is an attribute proc macro and work exactly like [cfg](https://doc.rust
 Below is the list of predefined aliases with their respective value.
 | Predicate | Value                  |
 |-----------|------------------------|
-| **ar**    | _target_arch_          |
-| **tf**    | _target_feature_       |
-| **os**    | _target_os_            |
-| **fm**    | _target_family_        |
-| **ev**    | _target_env_           |
-| **ed**    | _target_endian_        |
-| **pw**    | _target_pointer_width_ |
-| **vn**    | _target_vendor_        |
-| **at**    | _target_has_atomic_    |
+| **ar**    | _[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)_          |
+| **tf**    | _[target_feature](https://doc.rust-lang.org/reference/conditional-compilation.html#target_feature)_       |
+| **os**    | _[target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os)_            |
+| **fm**    | _[target_family](https://doc.rust-lang.org/reference/conditional-compilation.html#target_family)_        |
+| **ev**    | _[target_env](https://doc.rust-lang.org/reference/conditional-compilation.html#target_env)_           |
+| **ed**    | _[target_endian](https://doc.rust-lang.org/reference/conditional-compilation.html#target_endian)_        |
+| **pw**    | _[target_pointer_width](https://doc.rust-lang.org/reference/conditional-compilation.html#target_pointer_width)_ |
+| **vn**    | _[target_vendor](https://doc.rust-lang.org/reference/conditional-compilation.html#target_vendor)_        |
+| **at**    | _[target_has_atomic](https://doc.rust-lang.org/reference/conditional-compilation.html#target_has_atomic)_    |
 | **ft**    | _feature_              |
-| **pn**    | _panic_                |
-| _         | _Value written as is_  |
+| **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_                |
+| **_**         | _Value written as is_  |
 
 ## Aliases
 Below is the list of predefined aliases with their respective value.
