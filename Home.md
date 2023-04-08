@@ -2,7 +2,7 @@
 
 Revamped syntax and macros to easily manage all #[cfg] parameters in one package.
 
-### [1. Features](Features)
+### [:one: Features](Features)
 > Show me what you got!
 
 ### [2. Getting started](Getting-started)
