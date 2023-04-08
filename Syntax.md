@@ -80,4 +80,20 @@ meta_cfg is an attribute proc macro and work exactly like [cfg](https://doc.rust
 **Notes:** 
 * Like `target_cfg!`, `meta_cfg` always wrap arm with `doc | (arm)` if `doc` is not defined in the arm (even for legacy syntax). This allow `cargo doc` to always generate documentation targeted item. This feature can be deactivated. [More details here](Documentation)
 
-## Aliases and predicates
+## Predicates
+
+## Aliases
+Below is the list of predefined aliases with their respective value.
+| Alias   | Value                             |
+|---------|-----------------------------------|
+| linux   | linux:os                          |
+| unix    | unix:_                            |
+| windows | windows:_                         |
+| macos   | macos:os                          |
+| android | android:os                        |
+| ios     | ios:os                            |
+| wasm    | wasm:_                            |
+| doc     | doc:_                             |
+| test    | test:_                            |
+| desktop | linux:os \| windows:_ \| macos:os |
+| mobile  | android:os \| ios:os              |
