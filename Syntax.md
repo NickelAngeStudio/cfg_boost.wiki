@@ -94,7 +94,7 @@ Below is the list of predefined aliases with their respective value.
 | **pw**    | _[target_pointer_width](https://doc.rust-lang.org/reference/conditional-compilation.html#target_pointer_width)_ |
 | **vn**    | _[target_vendor](https://doc.rust-lang.org/reference/conditional-compilation.html#target_vendor)_        |
 | **at**    | _[target_has_atomic](https://doc.rust-lang.org/reference/conditional-compilation.html#target_has_atomic)_    |
-| **ft**    | _feature_              |
+| **ft**    | _[feature](https://doc.rust-lang.org/cargo/reference/features.html)_              |
 | **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_                |
 | **_**         | _Value written as is_  |
 
