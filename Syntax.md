@@ -47,9 +47,8 @@ fn foo() {
         _ => {}   // Mandatory wildcard arm.
     }
 }
-```
-this also work :
-```
+
+// This also works
 fn foo() {
     let os = match_cfg! {
         linux => "linux",
@@ -61,6 +60,20 @@ fn foo() {
 }
 ```
 
-### meta_cfg!
+### meta_cfg
+meta_cfg is an attribute proc macro and work exactly like [cfg](https://doc.rust-lang.org/rust-by-example/attribute/cfg.html) but with support of simplified syntax or legacy syntax.
+
+```
+#[meta_cfg(`simplified or legacy`)]
+
+// Legacy
+#[meta_cfg(#[cfg(all(not(windows), target_architecture="x86", feature="myfeature")])]
+
+// Simplified
+#[meta_cfg(!windows & x86:ar & myfeature:ft)]
+```
+
+**Notes:** 
+* Like `target_cfg!`, `meta_cfg` always wrap arm with `doc | (arm)` if `doc` is not defined in the arm (even for legacy syntax). This allow `cargo doc` to always generate documentation targeted item. This feature can be deactivated. [More details here](Documentation)
 
 ## Aliases and predicates
