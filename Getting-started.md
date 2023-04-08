@@ -5,7 +5,7 @@ cargo add cfg_boost
 ```
 
 ## <a name="setup">:two: Documentation dependency tags (optional)</a>
-To get them tags, you first need to copy-paste those at the end of your Cargo.toml:
+To get them tags on [docs.rs](https://docs.rs/), you first need to copy-paste those at the end of your Cargo.toml:
 ```
 [package.metadata.docs.rs]
 all-features = true
