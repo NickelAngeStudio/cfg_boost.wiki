@@ -83,8 +83,8 @@ meta_cfg is an attribute proc macro and work exactly like [cfg](https://doc.rust
 
 ## Predicates
 Below is the list of predefined aliases with their respective value.
-| Predicate | Target                  | Description |
-|-----------|------------------------|-------------|
+| Predicate | Target                  | Description | Example |
+|-----------|------------------------|-------------|----------|
 | **ar**    | _[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)_          | Option set once with the target's CPU architecture.|
 | **tf**    | _[target_feature](https://doc.rust-lang.org/reference/conditional-compilation.html#target_feature)_       | Option set for each platform feature available for the current compilation target. |
 | **os**    | _[target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os)_            | Option set once with the target's operating system. |
