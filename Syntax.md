@@ -18,7 +18,8 @@ becomes
 ## Legacy
 You can also use legacy syntax instead of simplified syntax. The `#[cfg()]` part is mandatory.
 
-Legacy and simplified syntax can't be mixed on the same arm.
+**Notes:** 
+* Legacy and simplified syntax can't be mixed on the same arm.
 
 ## Macros
 ### target_cfg!
