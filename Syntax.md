@@ -35,7 +35,31 @@ target_cfg! {
 * target_cfg! always wrap arm with `doc | (arm)` if `doc` is not defined in the arm (even for legacy syntax). This allow `cargo doc` to always generate documentation for each arm. This feature can be deactivated. [More details here](Documentation)
 
 ### match_cfg!
+This macro is used exclusively inside functions. The first matching arm is evaluated and all possible values must be covered with a [wildcard](https://doc.rust-lang.org/reference/patterns.html#wildcard-pattern).
 
+```
+fn foo() {
+    match_cfg! {
+        `simplified or legacy` => {
+            ... [0..N] ...
+         },
+        `simplified or legacy` => {},
+        _ => {}   // Mandatory wildcard arm.
+    }
+}
+```
+this also work :
+```
+fn foo() {
+    let os = match_cfg! {
+        linux => "linux",
+        #[cfg(windows)] => "windows",
+        _ => "unknown"
+    };
+
+
+}
+```
 
 ### meta_cfg!
 
