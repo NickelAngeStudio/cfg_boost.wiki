@@ -15,12 +15,12 @@ becomes
 ## Legacy
 You can also use legacy syntax instead of simplified syntax. The `#[cfg()]` part is mandatory.
 
-## target_cfg!
+## Macros
+### target_cfg!
+
+### match_cfg!
 
 
-## match_cfg!
-
-
-## meta_cfg!
+### meta_cfg!
 
 ## Aliases and predicates
