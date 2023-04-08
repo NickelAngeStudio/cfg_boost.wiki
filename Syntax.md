@@ -83,7 +83,7 @@ meta_cfg is an attribute proc macro and work exactly like [cfg](https://doc.rust
 
 ## Predicates
 Below is the list of predefined aliases with their respective value.
-| Predicate | Value                  | Description |
+| Predicate | Target                  | Description |
 |-----------|------------------------|-------------|
 | **ar**    | _[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)_          | Option set once with the target's CPU architecture.|
 | **tf**    | _[target_feature](https://doc.rust-lang.org/reference/conditional-compilation.html#target_feature)_       | Option set for each platform feature available for the current compilation target. |
@@ -96,7 +96,7 @@ Below is the list of predefined aliases with their respective value.
 | **at**    | _[target_has_atomic](https://doc.rust-lang.org/reference/conditional-compilation.html#target_has_atomic)_    | Option set for each bit width that the target supports atomic loads, stores, and compare-and-swap operations. |
 | **ft**    | _[feature](https://doc.rust-lang.org/cargo/reference/features.html)_              | Mechanism to express [conditional compilation](https://doc.rust-lang.org/reference/conditional-compilation.html) and [optional dependencies](https://doc.rust-lang.org/cargo/reference/features.html#optional-dependencies).
 | **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_                | Option set depending on the panic strategy. |
-| **_**         | _Value written as is_  |
+| **_**         | _n/a_  | Wildcard is used to write value as is.
 
 ## Aliases
 Below is the list of predefined aliases with their respective value.
