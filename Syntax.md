@@ -57,7 +57,7 @@ fn foo() {
         _ => "unknown"
     };
 
-
+    println!("Your operating system is {}", os);
 }
 ```
 
