@@ -16,3 +16,6 @@ then add this to your lib.rs and/or main.rs
 ```
 #![cfg_attr(docsrs, feature(doc_cfg))]
 ```
+
+## :three: All done.
+[Learn how to use the syntax.](Syntax)
