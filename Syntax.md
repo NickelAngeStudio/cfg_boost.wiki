@@ -5,11 +5,11 @@ Simplified syntax uses aliases and predicates separated by `&` and `|` instead o
 
 That means that 
 ```
-#[cfg(all(not(windows), target_architecture="x86", feature="myfeature")]
+#[cfg(all(not(windows), any(target_architecture="x86", feature="myfeature")))]
 ```
 becomes
 ```
-!windows & x86:ar & myfeature:ft
+!windows & (x86:ar | myfeature:ft)
 ```
 **Notes:** 
 * `x86:ar` is a predicate shortcut. `ar` means `target_architecture` while `x86` is the value targeted. You can get a list of predefined shortcut [here](TODO_LINK).
