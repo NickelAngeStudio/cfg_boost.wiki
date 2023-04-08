@@ -98,6 +98,8 @@ Below is the list of predefined aliases with their respective value.
 | **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_                | Option set depending on the panic strategy. |
 | **_**         | _n/a_  | Wildcard is used to write value as is.
 
+You can also define your own predicates. [See here](TODO_LINK)
+
 ## Aliases
 Below is the list of predefined aliases with their respective value.
 | Alias   | Value                             |
