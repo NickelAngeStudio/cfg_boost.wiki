@@ -83,19 +83,19 @@ meta_cfg is an attribute proc macro and work exactly like [cfg](https://doc.rust
 
 ## Predicates
 Below is the list of predefined aliases with their respective value.
-| Predicate | Value                  |
-|-----------|------------------------|
-| **ar**    | _[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)_          |
-| **tf**    | _[target_feature](https://doc.rust-lang.org/reference/conditional-compilation.html#target_feature)_       |
-| **os**    | _[target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os)_            |
-| **fm**    | _[target_family](https://doc.rust-lang.org/reference/conditional-compilation.html#target_family)_        |
-| **ev**    | _[target_env](https://doc.rust-lang.org/reference/conditional-compilation.html#target_env)_           |
-| **ed**    | _[target_endian](https://doc.rust-lang.org/reference/conditional-compilation.html#target_endian)_        |
-| **pw**    | _[target_pointer_width](https://doc.rust-lang.org/reference/conditional-compilation.html#target_pointer_width)_ |
-| **vn**    | _[target_vendor](https://doc.rust-lang.org/reference/conditional-compilation.html#target_vendor)_        |
-| **at**    | _[target_has_atomic](https://doc.rust-lang.org/reference/conditional-compilation.html#target_has_atomic)_    |
-| **ft**    | _[feature](https://doc.rust-lang.org/cargo/reference/features.html)_              |
-| **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_                |
+| Predicate | Value                  | Description |
+|-----------|------------------------|-------------|
+| **ar**    | _[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)_          | Option set once with the target's CPU architecture.|
+| **tf**    | _[target_feature](https://doc.rust-lang.org/reference/conditional-compilation.html#target_feature)_       | Option set for each platform feature available for the current compilation target. |
+| **os**    | _[target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os)_            | Option set once with the target's operating system. |
+| **fm**    | _[target_family](https://doc.rust-lang.org/reference/conditional-compilation.html#target_family)_        | Option providing a more generic description of a target. |
+| **ev**    | _[target_env](https://doc.rust-lang.org/reference/conditional-compilation.html#target_env)_           | Option set with further disambiguating information about the target platform. |
+| **ed**    | _[target_endian](https://doc.rust-lang.org/reference/conditional-compilation.html#target_endian)_        | Option set once with either a value of "little" or "big" depending on the endianness of the target's CPU. |
+| **pw**    | _[target_pointer_width](https://doc.rust-lang.org/reference/conditional-compilation.html#target_pointer_width)_ | Option set once with the target's pointer width in bits. |
+| **vn**    | _[target_vendor](https://doc.rust-lang.org/reference/conditional-compilation.html#target_vendor)_        | Option set once with the vendor of the target. |
+| **at**    | _[target_has_atomic](https://doc.rust-lang.org/reference/conditional-compilation.html#target_has_atomic)_    | Option set for each bit width that the target supports atomic loads, stores, and compare-and-swap operations. |
+| **ft**    | _[feature](https://doc.rust-lang.org/cargo/reference/features.html)_              | Mechanism to express [conditional compilation](https://doc.rust-lang.org/reference/conditional-compilation.html) and [optional dependencies](https://doc.rust-lang.org/cargo/reference/features.html#optional-dependencies).
+| **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_                | Option set depending on the panic strategy. |
 | **_**         | _Value written as is_  |
 
 ## Aliases
