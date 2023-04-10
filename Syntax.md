@@ -113,6 +113,7 @@ Below is the list of predefined aliases with their respective value.
 | **wasm**    | _wasm:__                            |
 | **doc**     | _doc:__                             |
 | **test**    | _test:__                            |
+| **debug**    | debug_assertions:__                |
 | **desktop** | _linux:os \| windows:_ \| macos:os_ |
 | **mobile**  | _android:os \| ios:os_              |
 
