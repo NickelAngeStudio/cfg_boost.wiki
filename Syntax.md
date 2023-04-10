@@ -83,20 +83,20 @@ meta_cfg is an attribute proc macro and work exactly like [cfg](https://doc.rust
 
 ## Predicates
 Below is the list of predefined aliases with their respective value.
-| Predicate | Target                  | Description | Example |
+| Predicate | Target                  | Description | Examples |
 |-----------|------------------------|-------------|----------|
-| **ar**    | _[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)_          | Option set once with the target's CPU architecture.|
-| **tf**    | _[target_feature](https://doc.rust-lang.org/reference/conditional-compilation.html#target_feature)_       | Option set for each platform feature available for the current compilation target. |
-| **os**    | _[target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os)_            | Option set once with the target's operating system. |
-| **fm**    | _[target_family](https://doc.rust-lang.org/reference/conditional-compilation.html#target_family)_        | Option providing a more generic description of a target. |
-| **ev**    | _[target_env](https://doc.rust-lang.org/reference/conditional-compilation.html#target_env)_           | Option set with further disambiguating information about the target platform. |
-| **ed**    | _[target_endian](https://doc.rust-lang.org/reference/conditional-compilation.html#target_endian)_        | Option set once with either a value of "little" or "big" depending on the endianness of the target's CPU. |
-| **pw**    | _[target_pointer_width](https://doc.rust-lang.org/reference/conditional-compilation.html#target_pointer_width)_ | Option set once with the target's pointer width in bits. |
-| **vn**    | _[target_vendor](https://doc.rust-lang.org/reference/conditional-compilation.html#target_vendor)_        | Option set once with the vendor of the target. |
-| **at**    | _[target_has_atomic](https://doc.rust-lang.org/reference/conditional-compilation.html#target_has_atomic)_    | Option set for each bit width that the target supports atomic loads, stores, and compare-and-swap operations. |
-| **ft**    | _[feature](https://doc.rust-lang.org/cargo/reference/features.html)_              | Mechanism to express [conditional compilation](https://doc.rust-lang.org/reference/conditional-compilation.html) and [optional dependencies](https://doc.rust-lang.org/cargo/reference/features.html#optional-dependencies).
-| **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_                | Option set depending on the panic strategy. |
-| **_**         | _n/a_  | Wildcard is used to write value as is.
+| **ar**    | _[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)_          | Option set once with the target's CPU architecture.| x86_64:ar<br>arm:ar |
+| **tf**    | _[target_feature](https://doc.rust-lang.org/reference/conditional-compilation.html#target_feature)_       | Option set for each platform feature available for the current compilation target. | sse4.1:tf<br>avx2:tf |
+| **os**    | _[target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os)_            | Option set once with the target's operating system. | ios:os<br>android:os |
+| **fm**    | _[target_family](https://doc.rust-lang.org/reference/conditional-compilation.html#target_family)_        | Option providing a more generic description of a target. | unix:fm<br>wasm:fm |
+| **ev**    | _[target_env](https://doc.rust-lang.org/reference/conditional-compilation.html#target_env)_           | Option set with further disambiguating information about the target platform. | gnu:ev<br>msvc:ev |
+| **ed**    | _[target_endian](https://doc.rust-lang.org/reference/conditional-compilation.html#target_endian)_        | Option set once with either a value of "little" or "big" depending on the endianness of the target's CPU. | little:ed<br>big:ed
+| **pw**    | _[target_pointer_width](https://doc.rust-lang.org/reference/conditional-compilation.html#target_pointer_width)_ | Option set once with the target's pointer width in bits. | 32:pw<br>64:pw |
+| **vn**    | _[target_vendor](https://doc.rust-lang.org/reference/conditional-compilation.html#target_vendor)_        | Option set once with the vendor of the target. | apple:vn<br>fortanix:vn |
+| **at**    | _[target_has_atomic](https://doc.rust-lang.org/reference/conditional-compilation.html#target_has_atomic)_    | Option set for each bit width that the target supports atomic loads, stores, and compare-and-swap operations. | 64:at<br>ptr:at |
+| **ft**    | _[feature](https://doc.rust-lang.org/cargo/reference/features.html)_              | Mechanism to express [conditional compilation](https://doc.rust-lang.org/reference/conditional-compilation.html) and [optional dependencies](https://doc.rust-lang.org/cargo/reference/features.html#optional-dependencies). | webp:ft<br>std:ft |
+| **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_                | Option set depending on the panic strategy. | abort:pn<br>unwind:pn |
+| **_**         | _n/a_  | Wildcard is used to write value as is. | windows:_ <br>unix:_ |
 
 You can also define your own predicates. [See here](TODO_LINK)
 
