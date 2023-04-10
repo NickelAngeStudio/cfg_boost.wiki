@@ -118,3 +118,5 @@ Below is the list of predefined aliases with their respective value.
 | **mobile**  | _android:os \| ios:os_              |
 
 You can also define your own aliases. [See here](TODO_LINK)
+
+## Modifiers
