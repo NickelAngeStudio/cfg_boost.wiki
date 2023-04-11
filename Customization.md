@@ -9,13 +9,13 @@ It is highly recommended to use `.cargo/config.toml` at the root of your project
 ## :two: Alias
 Alias are used as shortcut to simplify multiple configuration predicate.
 
-### 2.1 Syntax
+### Syntax
 To add a new alias, enter a new line in `config.toml` according to this format : 
 > cfg_boost-{alias_name} = { value = "{alias_value}", force = false }
 
 You must remove the brackets {}. The `force` parameters will overwrite other definition of that alias if `true`. The `alias` name cannot contains special characters. The `alias_value` must be written in cfg_boost [syntax](Syntax).
 
-### 2.2 Examples
+### Examples
 
 The default `desktop` alias is : 
 > cfg_boost-desktop = { value = "windows:os | linux:os | macos:os", force = false }
@@ -34,14 +34,14 @@ Custom predicate are used to define new compilation condition. Rust contains mul
 
 If you wanted to create a new one, for example to target different console platform, you could use your own `platform` predicate like `#[cfg(platform = "ibox")]`.
 
-### 3.1 Syntax
+### Syntax
 To add a new custom predicate, enter a new line in `config.toml` according to this format :
 > cfg_boost_predicate-{shortcut} = { value = "{predicate_name} = \"{}\"", force = true }.
 
 Shortcut can be as along as you want and must not contain any special characters. All default predicate are 2 characters long by convention.
 You must remove the brackets {}. The `force` parameters will overwrite other definition of that alias if `true`. The `predicate_name` must be proceeded by the equality `=` then brackets `{}` between escape characters `\"`.
 
-### 3.2 Example(s)
+### Example(s)
 
 This is how all default predicate would be written in `config.toml` : 
 > **target_arch**<br>
