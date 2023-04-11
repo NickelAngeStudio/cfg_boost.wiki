@@ -120,3 +120,65 @@ Below is the list of predefined aliases with their respective value.
 You can also define your own aliases. [See here](Customization#two-alias)
 
 ## :six: Modifiers
+cfg_boost provides 3 arm modifier that must be written as the first character of an arm. They are used for debug testing and will panic! on release compilation. 
+
+This behaviour can be changed by inserting 
+```
+cfg_boost_release_modifier_behaviour = { value = "ignore", force = true }
+```
+in the `[env]` section of your `config.toml`. By doing so, modifiers will be ignored at compile time instead of panic!.
+
+### Activate (+)
+Inserting `+` before an arm will activate it.
+```
+// First arm will be activated even if the operating system `foo` doesn't exists.
+target_cfg!{
+    + foo:os => ...,
+    foo:os => ...,
+}
+```
+
+**Note :**  match_cfg! macro can only have 1 `+` modifier.
+
+### Deactivate (-)
+Inserting `-` before an arm will deactivate it, even if condition happen to be true.
+```
+// #[cfg(all())] is always true but won't activate because of `-`
+target_cfg!{
+    - #[cfg(all())] => ...,
+    desktop => ...,
+}
+```
+**Note :**  match_cfg! wildcard arm `_` cannot have `-` modifier.
+
+### Panic(@)
+Inserting `@` before one or many arms will cause the macro to panic! with the details of those arms. This allow you to see what cfg_boost write in the TokenStream. Of course they need to be removed to resume execution.
+
+```
+target_cfg! {
+    @ desktop => mod desktop_only;,
+    @ mobile => mod mobile_only;,
+}
+```
+will panic! with the message 
+```
+proc macro panicked
+message: 
+*** Macro panicked because some arm have the `@` modifier ***
+
+Arm : desktop
+Syntax : Simplified
+Modifier : Panic
+Predicates : any(target_os = "linux", any(windows, target_os = "macos"))
+#[cfg()] : #[cfg(any(doc, any(target_os = "linux", any(windows, target_os = "macos"))))]
+#[cfg_attr()] : #[cfg_attr(docsrs, doc(cfg(any(target_os = "linux", any(windows, target_os = "macos")))))]
+Content : mod desktop_only
+
+Arm : mobile
+Syntax : Simplified
+Modifier : Panic
+Predicates : any(target_os = "android", target_os = "ios")
+#[cfg()] : #[cfg(any(doc, any(target_os = "android", target_os = "ios")))]
+#[cfg_attr()] : #[cfg_attr(docsrs, doc(cfg(any(target_os = "android", target_os = "ios"))))]
+Content : mod mobile_only
+```
