@@ -12,8 +12,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Panic (@)](#panic-)<br>
 [7. Customization](#seven-customization)
 
-cfg_boost supports a new simplified syntax and the Rust cfg syntax (also known as legacy syntax in cfg_boost).
-
 ## :one: Simplified
 Simplified syntax uses aliases and predicates separated by `&` and `|` instead of `all()` and `any()`. Negation is done via `!` instead of `not()`. You can also group them with parenthesis `()`.
 
