@@ -1,3 +1,8 @@
+_[1. Location](#one-location)&nbsp;&nbsp;&nbsp;&nbsp;
+[2. Alias](#two-alias)&nbsp;&nbsp;&nbsp;&nbsp;
+[3. Predicate](#three-predicate)&nbsp;&nbsp;&nbsp;&nbsp;
+[4. Default](#four-default-configtoml)_
+
 ## :one: Location
 Alias and custom type are defined in the [config.toml](https://doc.rust-lang.org/cargo/reference/config.html).<br>
 _**Not to be confused with Cargo.toml!**_
@@ -26,7 +31,7 @@ While the default `mobile` alias is :
 If you wanted to define something that (target x86_64 architecture, with sse4.2 feature, for windows and big endian) or linux : 
 > cfg_boost-x64_or_linux = { value = "(x86_64:ar & sse4.2:tf & windows:os) | linux:os", force = false }
 
-### 2.3 Warning
+### Warning
 Do NOT put aliases in aliases value. The result might be unexpected or an infinite loop.
 
 ## :three: Predicate
