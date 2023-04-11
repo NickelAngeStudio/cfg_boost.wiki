@@ -81,11 +81,15 @@ This would be the content of `.cargo/config.toml` for default aliases and predic
 > [env]<br>
 > #Default `cfg_boost` aliases<br>
 > cfg_boost-linux = { value = "linux:os", force = false }<br>
-> cfg_boost-windows = { value = "windows:os", force = false }<br>
+> cfg_boost-unix = { value = "unix:_", force = false }<br>
+> cfg_boost-windows = { value = "windows:_", force = false }<br>
 > cfg_boost-macos = { value = "macos:os", force = false }<br>
 > cfg_boost-android = { value = "android:os", force = false }<br>
 > cfg_boost-ios = { value = "ios:os", force = false }<br>
-> cfg_boost-wasm = { value = "wasm:fm", force = false }<br>
+> cfg_boost-wasm = { value = "wasm:_", force = false }<br>
+> cfg_boost-doc = { value = "doc:_", force = false }<br>
+> cfg_boost-test = { value = "test:_", force = false }<br>
+> cfg_boost-debug = { value = "debug_assertions:_", force = false }<br>
 > cfg_boost-desktop = { value = "linux:os | windows:os | macos:os", force = false }<br>
 > cfg_boost-mobile = { value = "android:os | ios:os", force = false }<br><br>
 > #Default `cfg_boost` configuration predicates<br>
