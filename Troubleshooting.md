@@ -36,6 +36,6 @@ test_cfg!{
 
 #### <a name="dep_tag">4. Dependency tags don't appear when I run `cargo doc`</a>
 
-* [Solution right here](Documentation#preview-tags)
+* [See `Preview tags` section in documentation](Documentation#preview-tags)
 
 
