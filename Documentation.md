@@ -101,7 +101,7 @@ then add this to your `src/lib.rs` and/or `src/main.rs`
 ```
 
 ### Preview tags
-<ins>**Wait! I did that and them tags don't appear when I run `cargo doc`! Refund!**</ins>
+<ins>**Wait! I did those steps and them tags don't appear when I run `cargo doc`! Refund!**</ins>
 
 _**Bad news**... those can be previewed only on nightly toolchain (which [docs.rs](https://docs.rs/) uses) ..._
 
