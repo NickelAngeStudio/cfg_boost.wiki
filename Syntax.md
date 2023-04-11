@@ -98,7 +98,7 @@ Below is the list of predefined aliases with their respective value.
 | **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_                | Option set depending on the panic strategy. | abort:pn<br>unwind:pn |
 | **_**         | _n/a_  | Wildcard is used to write value as is.<br>Ex. : `windows:_` become `#[cfg(windows)]`  | windows:_ <br>unix:_ |
 
-You can also define your own predicates. [See here](TODO_LINK)
+You can also define your own predicates. [See here](Customization#three-predicate)
 
 ## Aliases
 Below is the list of predefined aliases with their respective value.
@@ -117,6 +117,6 @@ Below is the list of predefined aliases with their respective value.
 | **desktop** | _linux:os \| windows:_ \| macos:os_ |
 | **mobile**  | _android:os \| ios:os_              |
 
-You can also define your own aliases. [See here](TODO_LINK)
+You can also define your own aliases. [See here](Customization#two-alias)
 
 ## Modifiers
