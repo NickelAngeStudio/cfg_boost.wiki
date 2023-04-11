@@ -36,7 +36,7 @@ impl MyStruct {
 ```
 
 ### Solution 2
-Have only one arm documented. Deactivate `doc` using `!doc & ()`.
+Have only one arm documented. Deactivate `doc` on other arms using `!doc & ()`.
 ```
 // This will NOT conflict 
 target_cfg!{
