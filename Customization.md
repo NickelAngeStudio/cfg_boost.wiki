@@ -11,32 +11,32 @@ Alias are used as shortcut to simplify multiple configuration predicate.
 
 ### 2.1 Syntax
 To add a new alias, enter a new line in `config.toml` according to this format : 
-> target_cfg-{alias_name} = { value = "{alias_value}", force = false }
+> cfg_boost-{alias_name} = { value = "{alias_value}", force = false }
 
-You must remove the brackets {}. The `force` parameters will overwrite other definition of that alias if `true`. The `alias` name cannot contains special characters. The `alias_value` must be written in target_cfg [syntax](Syntax).
+You must remove the brackets {}. The `force` parameters will overwrite other definition of that alias if `true`. The `alias` name cannot contains special characters. The `alias_value` must be written in cfg_boost [syntax](Syntax).
 
 ### 2.2 Examples
 
 The default `desktop` alias is : 
-> target_cfg-desktop = { value = "windows:os | linux:os | macos:os", force = false }
+> cfg_boost-desktop = { value = "windows:os | linux:os | macos:os", force = false }
 
 While the default `mobile` alias is : 
-> target_cfg-mobile = { value = "android:os | ios:os", force = false }
+> cfg_boost-mobile = { value = "android:os | ios:os", force = false }
 
 If you wanted to define something that (target x86_64 architecture, with sse4.2 feature, for windows and big endian) or linux : 
-> target_cfg-x64_or_linux = { value = "(x86_64:ar & sse4.2:tf & windows:os) | linux:os", force = false }
+> cfg_boost-x64_or_linux = { value = "(x86_64:ar & sse4.2:tf & windows:os) | linux:os", force = false }
 
 ### 2.3 Warning
-Do NOT put aliases in aliases value. The result might be unexpected.
+Do NOT put aliases in aliases value. The result might be unexpected or an infinite loop.
 
 ## 3. Predicate
-Custom predicate are used to define new compilation condition. Rust contains multiple predefined predicate like `[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)`, `[target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os)`, `[Features](https://doc.rust-lang.org/cargo/reference/features.html#features)`, etc... Those default predicate are already taken in charge by default by target_cfg.
+Custom predicate are used to define new compilation condition. Rust contains multiple predefined predicate like [target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch), [target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os), [Features](https://doc.rust-lang.org/cargo/reference/features.html#features), etc... Those default predicate are already taken in charge by default by cfg_boost.
 
 If you wanted to create a new one, for example to target different console platform, you could use your own `platform` predicate like `#[cfg(platform = "ibox")]`.
 
 ### 3.1 Syntax
 To add a new custom predicate, enter a new line in `config.toml` according to this format :
-> target_cfg_predicate-{shortcut} = { value = "{predicate_name} = \"{}\"", force = true }.
+> cfg_boost_predicate-{shortcut} = { value = "{predicate_name} = \"{}\"", force = true }.
 
 Shortcut can be as along as you want and must not contain any special characters. All default predicate are 2 characters long by convention.
 You must remove the brackets {}. The `force` parameters will overwrite other definition of that alias if `true`. The `predicate_name` must be proceeded by the equality `=` then brackets `{}` between escape characters `\"`.
@@ -45,30 +45,30 @@ You must remove the brackets {}. The `force` parameters will overwrite other def
 
 This is how all default predicate would be written in `config.toml` : 
 > **target_arch**<br>
-> target_cfg_predicate-ar = { value = "target_arch = \"{}\"", force = true }<br><br>
+> cfg_boost_predicate-ar = { value = "target_arch = \"{}\"", force = true }<br><br>
 > **target_feature**<br><br>
-> target_cfg_predicate-tf = { value = "target_feature = \"{}\"", force = true }<br><br>
+> cfg_boost_predicate-tf = { value = "target_feature = \"{}\"", force = true }<br><br>
 > **target_os**<br>
-> target_cfg_predicate-os = { value = "target_os = \"{}\"", force = true }<br><br>
+> cfg_boost_predicate-os = { value = "target_os = \"{}\"", force = true }<br><br>
 > **target_family**<br>
-> target_cfg_predicate-fm = { value = "target_family = \"{}\"", force = true }<br><br>
+> cfg_boost_predicate-fm = { value = "target_family = \"{}\"", force = true }<br><br>
 > **target_env**<br>
-> target_cfg_predicate-ev = { value = "target_env = \"{}\"", force = true }<br><br>
+> cfg_boost_predicate-ev = { value = "target_env = \"{}\"", force = true }<br><br>
 > **target_endian**<br>
-> target_cfg_predicate-ed = { value = "target_endian = \"{}\"", force = true }<br><br>
+> cfg_boost_predicate-ed = { value = "target_endian = \"{}\"", force = true }<br><br>
 > **target_pointer_width**<br>
-> target_cfg_predicate-pw = { value = "target_pointer_width = \"{}\"", force = true }<br><br>
+> cfg_boost_predicate-pw = { value = "target_pointer_width = \"{}\"", force = true }<br><br>
 > **target_vendor**<br>
-> target_cfg_predicate-vn = { value = "target_vendor = \"{}\"", force = true }<br><br>
+> cfg_boost_predicate-vn = { value = "target_vendor = \"{}\"", force = true }<br><br>
 > **target_has_atomic**<br>
-> target_cfg_predicate-at = { value = "target_has_atomic = \"{}\"", force = true } <br><br>
+> cfg_boost_predicate-at = { value = "target_has_atomic = \"{}\"", force = true } <br><br>
 > **panic**<br>
-> target_cfg_predicate-pn = { value = "panic = \"{}\"", force = true }<br><br>
+> cfg_boost_predicate-pn = { value = "panic = \"{}\"", force = true }<br><br>
 > **feature**<br>
-> target_cfg_predicate-ft = { value = "feature = \"{}\"", force = true }
+> cfg_boost_predicate-ft = { value = "feature = \"{}\"", force = true }
 
 Our new `platform` predicate syntax would be : 
-> target_cfg_predicate-plt = { value = "platform = \"{}\"", force = true }
+> cfg_boost_predicate-plt = { value = "platform = \"{}\"", force = true }
 
 Once added, we could use our new predicate target `ibox` only : 
 > #[cfg_target(ibox:plt)]<br>
@@ -79,24 +79,24 @@ Once added, we could use our new predicate target `ibox` only :
 ## 4. Default config.toml
 This would be the content of `.cargo/config.toml` for default aliases and predicates (example only) : 
 > [env]<br>
-> #Default `target_cfg` aliases<br>
-> target_cfg-linux = { value = "linux:os", force = false }<br>
-> target_cfg-windows = { value = "windows:os", force = false }<br>
-> target_cfg-macos = { value = "macos:os", force = false }<br>
-> target_cfg-android = { value = "android:os", force = false }<br>
-> target_cfg-ios = { value = "ios:os", force = false }<br>
-> target_cfg-wasm = { value = "wasm:fm", force = false }<br>
-> target_cfg-desktop = { value = "linux:os | windows:os | macos:os", force = false }<br>
-> target_cfg-mobile = { value = "android:os | ios:os", force = false }<br><br>
-> #Default `target_cfg` configuration predicates<br>
-> target_cfg_predicate-ar = { value = "target_arch = \"{}\"", force = true } <br>
-> target_cfg_predicate-tf = { value = "target_feature = "{}"", force = true }<br>
-> target_cfg_predicate-os = { value = "target_os = \"{}\"", force = true } <br>
-> target_cfg_predicate-fm = { value = "target_family = \"{}\"", force = true } <br>
-> target_cfg_predicate-ev = { value = "target_env = \"{}\"", force = true } <br>
-> target_cfg_predicate-ed = { value = "target_endian = \"{}\"", force = true } <br>
-> target_cfg_predicate-pw = { value = "target_pointer_width = \"{}\"", force = true } <br>
-> target_cfg_predicate-vn = { value = "target_vendor = \"{}\"", force = true } <br>
-> target_cfg_predicate-at = { value = "target_has_atomic = \"{}\"", force = true } <br>
-> target_cfg_predicate-pn = { value = "panic = \"{}\"", force = true }<br>
-> target_cfg_predicate-ft = { value = "feature = \"{}\"", force = true }<br>
+> #Default `cfg_boost` aliases<br>
+> cfg_boost-linux = { value = "linux:os", force = false }<br>
+> cfg_boost-windows = { value = "windows:os", force = false }<br>
+> cfg_boost-macos = { value = "macos:os", force = false }<br>
+> cfg_boost-android = { value = "android:os", force = false }<br>
+> cfg_boost-ios = { value = "ios:os", force = false }<br>
+> cfg_boost-wasm = { value = "wasm:fm", force = false }<br>
+> cfg_boost-desktop = { value = "linux:os | windows:os | macos:os", force = false }<br>
+> cfg_boost-mobile = { value = "android:os | ios:os", force = false }<br><br>
+> #Default `cfg_boost` configuration predicates<br>
+> cfg_boost_predicate-ar = { value = "target_arch = \"{}\"", force = true } <br>
+> cfg_boost_predicate-tf = { value = "target_feature = "{}"", force = true }<br>
+> cfg_boost_predicate-os = { value = "target_os = \"{}\"", force = true } <br>
+> cfg_boost_predicate-fm = { value = "target_family = \"{}\"", force = true } <br>
+> cfg_boost_predicate-ev = { value = "target_env = \"{}\"", force = true } <br>
+> cfg_boost_predicate-ed = { value = "target_endian = \"{}\"", force = true } <br>
+> cfg_boost_predicate-pw = { value = "target_pointer_width = \"{}\"", force = true } <br>
+> cfg_boost_predicate-vn = { value = "target_vendor = \"{}\"", force = true } <br>
+> cfg_boost_predicate-at = { value = "target_has_atomic = \"{}\"", force = true } <br>
+> cfg_boost_predicate-pn = { value = "panic = \"{}\"", force = true }<br>
+> cfg_boost_predicate-ft = { value = "feature = \"{}\"", force = true }<br>
