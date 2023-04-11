@@ -83,6 +83,17 @@ As seen in [features](Features#five-automatic-docsrs-dependency-tag), cfg_boost 
 ![Tag](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/tag.png?raw=true)
 
 ### Enabling dependency tags
+To get them tags on [docs.rs](https://docs.rs/), you first need to copy-paste those at the end of your `Cargo.toml`:
+```
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
+```
+
+then add this to your `src/lib.rs` and/or `src/main.rs`
+```
+#![cfg_attr(docsrs, feature(doc_cfg))]
+```
 
 ### How to preview them
 
