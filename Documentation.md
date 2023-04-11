@@ -54,7 +54,7 @@ target_cfg!{
 
 
 ### Solution 3
-To disable auto documentation, add
+Disable this auto doc feature by inserting
 ```
 cfg_boost_autodoc = { value = "false" }
 ```
