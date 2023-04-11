@@ -113,8 +113,8 @@ cfg_boost only uses stable features thus can be compile via the Rust stable tool
 * [Legacy syntax support.](Syntax)
 * [Customize your own predicates](TODO_LINK).
 * [Documentation friendly](TODO_LINK).
+* [Quickly activate/deactivate configuration for tests](TODO_LINK)
 * Are you still reading this? [Get started and discover them all!](https://github.com/NickelAngeStudio/cfg_boost/wiki/Getting-started)
-
 
 
 
