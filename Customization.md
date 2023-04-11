@@ -1,7 +1,12 @@
-_[1. Location](#one-location)&nbsp;&nbsp;&nbsp;&nbsp;
-[2. Alias](#two-alias)&nbsp;&nbsp;&nbsp;&nbsp;
-[3. Predicate](#three-predicate)&nbsp;&nbsp;&nbsp;&nbsp;
-[4. Default](#four-default-configtoml)_
+[1. Location](#one-location)<br>
+[2. Alias](#two-alias)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Syntax](#syntax)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Examples](#examples)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Warning](#warning)<br>
+[3. Predicate](#three-predicate)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Syntax](#syntax-1)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Examples](#examples-1)<br>
+[4. Default config.toml](#four-default-configtoml)
 
 ## :one: Location
 Alias and custom type are defined in the [config.toml](https://doc.rust-lang.org/cargo/reference/config.html).<br>
