@@ -82,8 +82,5 @@ target_cfg!{
 ### How to preview them
 
 
-## :three: Same signature functions
-
-
 
 
