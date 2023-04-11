@@ -1,3 +1,7 @@
+[1. Installation](#one-installation)<br>
+[2. Documentation dependency tags (optional)](#two-documentation-dependency-tags-optional)<br>
+[3. All done](#three-all-done)<br>
+
 ## <a name="install">:one: Installation</a>
 Execute this command in your Rust project folder.
 ```
