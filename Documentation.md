@@ -1,3 +1,8 @@
+[1. Arm documentation behavior]
+[2. Dependency tags]
+&nbsp;&nbsp;&nbsp;&nbsp;[Enabling dependency tags]
+&nbsp;&nbsp;&nbsp;&nbsp;[Preview tags]
+
 ## :one: Arm documentation behavior
 By default, **ALL** arms let `cargo doc` document their content when `doc` is not defined in arm.<br>
 
