@@ -1,3 +1,14 @@
+[1. Simplified syntax](#one-simplified-syntax)<br>
+[2. Arm-like matching system](#two-arm-like-matching-system)<br>
+[3. Multiple items per arm](#three-multiple-items-per-arm)<br>
+[4. Performance](#four-performance)<br>
+[5. Automatic docs.rs dependency tag](#five-automatic-docsrs-dependency-tag)<br>
+[6. Aliases](#six-aliases)<br>
+[7. Customizable](#seven-customizable)<br>
+[8. Syntax verification](#eight-syntax-verification)<br>
+[9. Stable toolchain compatibility](#nine-stable-toolchain-compatibility)<br>
+[10. And more!](#keycap_ten-and-more)
+
 ## :one: Simplified syntax
 cfg_boost uses a simplified predicate syntax with `! (not)`, `& (and)`, `| (or)` and parenthesis.
 
