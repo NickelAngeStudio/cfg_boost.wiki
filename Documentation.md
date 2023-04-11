@@ -79,6 +79,8 @@ target_cfg!{
 _**Make sure to revisit your generated documentation after disabling auto doc feature.**_
 
 ## :two: Dependency tags
+As seen in [features](Features), cfg_boost can generate those tags.
+![Tag](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/tag.png?raw=true)
 
 ### Enabling dependency tags
 
