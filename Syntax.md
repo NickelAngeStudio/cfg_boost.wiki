@@ -1,4 +1,9 @@
-[Simplified](#one-simplified)&nbsp;&nbsp;[Macros](#three-macros)
+_[1. Simplified](#one-simplified)&nbsp;&nbsp;&nbsp;&nbsp;
+[2. Legacy](#two-legacy)&nbsp;&nbsp;&nbsp;&nbsp;
+[3. Macros](#three-macros) : [target_cfg!](#target_cfg), [match_cfg!](#match_cfg), [meta_cfg](#meta_cfg)&nbsp;&nbsp;&nbsp;&nbsp;
+[4. Predicates](#four-predicates)&nbsp;&nbsp;&nbsp;&nbsp;
+[5. Aliases](#five-aliases)&nbsp;&nbsp;&nbsp;&nbsp;
+[6. Modifiers](#six-modifiers)_
 
 cfg_boost supports a new simplified syntax and the Rust cfg syntax (also known as legacy syntax in cfg_boost).
 
