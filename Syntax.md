@@ -1,6 +1,6 @@
 cfg_boost supports a new simplified syntax and the Rust cfg syntax (also known as legacy syntax in cfg_boost).
 
-## Simplified
+## :one: Simplified
 Simplified syntax uses aliases and predicates separated by `&` and `|` instead of `all()` and `any()`. Negation is done via `!` instead of `not()`. You can also group them with parenthesis `()`.
 
 That means that 
@@ -16,13 +16,13 @@ becomes
 * `windows` is an alias. Aliases don't have predicate shortcuts. You can get a list of predefined aliases [here](#aliases).
 * Negation `!` can also be used before parenthesis `()`. Ex. : `windows | !(x86:ar | myfeature:ft)` is valid.
 
-## Legacy
+## :two: Legacy
 You can also use legacy syntax instead of simplified syntax. The `#[cfg()]` part is mandatory.
 
 **Notes:** 
 * Legacy and simplified syntax can't be mixed on the same arm.
 
-## Macros
+## :three: Macros
 ### target_cfg!
 This macro is used exclusively in the item declaration part of your code. It will `panic!` if used inside a function. Contrary to `match_cfg!`, any matching arm WILL be included and not all cases are covered with a `wildcard(_)`.
 
@@ -81,7 +81,7 @@ meta_cfg is an attribute proc macro and work exactly like [cfg](https://doc.rust
 **Notes:** 
 * Like `target_cfg!`, `meta_cfg` always wrap arm with `doc | (arm)` if `doc` is not defined in the arm (even for legacy syntax). This allow `cargo doc` to always generate documentation targeted item. This feature can be deactivated. [More details here](Documentation)
 
-## Predicates
+## :four: Predicates
 Below is the list of predefined aliases with their respective value.
 | Predicate | Target                  | Description | Examples |
 |-----------|------------------------|-------------|----------|
@@ -100,7 +100,7 @@ Below is the list of predefined aliases with their respective value.
 
 You can also define your own predicates. [See here](Customization#three-predicate)
 
-## Aliases
+## :five: Aliases
 Below is the list of predefined aliases with their respective value.
 | Alias   | Value                             |
 |---------|-----------------------------------|
@@ -119,4 +119,4 @@ Below is the list of predefined aliases with their respective value.
 
 You can also define your own aliases. [See here](Customization#two-alias)
 
-## Modifiers
+## :six: Modifiers
