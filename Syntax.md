@@ -1,3 +1,17 @@
+[1. Simplified syntax](#one-simplified)<br>
+[2. Legacy syntax](#two-legacy)<br>
+[3. Macros](#three-macros)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[target_cfg!](#target_cfg)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[match_cfg!](#match_cfg)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[meta_cfg](#meta_cfg)<br>
+[4. Predicates](#four-predicates)<br>
+[5. Aliases](#five-aliases)<br>
+[6. Modifiers](#six-modifiers)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Activate (+)](#activate-)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Deactivate (-)](#deactivate--)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Panic (@)](#panic)<br>
+[7. Customization](#seven-customization)
+
 _[1. Simplified](#one-simplified)&nbsp;&nbsp;&nbsp;&nbsp;
 [2. Legacy](#two-legacy)&nbsp;&nbsp;&nbsp;&nbsp;
 [3. Macros](#three-macros) : [target_cfg!](#target_cfg), [match_cfg!](#match_cfg), [meta_cfg](#meta_cfg)&nbsp;&nbsp;&nbsp;&nbsp;
@@ -158,7 +172,7 @@ target_cfg!{
 ```
 **Note :**  match_cfg! wildcard arm `_` cannot have `-` modifier.
 
-### Panic(@)
+### Panic (@)
 Inserting `@` before one or many arms will cause the macro to panic! with the details of those arms. This allow you to see what cfg_boost write in the TokenStream. Of course they need to be removed to resume execution.
 
 ```
