@@ -1,7 +1,7 @@
 ## :one: Arm documentation behavior
 By default, **ALL** arms let `cargo doc` document their content when `doc` is not defined in arm.<br>
 
-**That mean that same name item in declaration will create a panic! conflict during documentation.**
+**That mean that items with the same name in declaration will create a panic! conflict during documentation.**
 ```
 // This will conflict 
 target_cfg!{
@@ -16,9 +16,10 @@ target_cfg!{
 }
 ```
 
-There exists 3 solution for that problem.
+_**Thankfully, there exists 3 solution for that problem.**_
+
 ### Solution 1
-See if the same name function can be implemented instead.
+See if the same name item can be implemented instead.
 ```
 impl MyStruct {
    // This will NOT conflict when in implementation, even with same name.
@@ -60,7 +61,7 @@ cfg_boost_autodoc = { value = "false" }
 ```
 in your `.cargo/config.toml` `[env]` section.
 
-You will then have to specify which arm to document with `doc | ()`
+You will then have to specify which arm to document with `doc | ()`.
 ```
 // This will NOT conflict 
 target_cfg!{
@@ -74,6 +75,8 @@ target_cfg!{
    }
 }
 ```
+
+_**Make sure to revisit your generated documentation after disabling auto doc feature.**_
 
 ## :two: Dependency tags
 
