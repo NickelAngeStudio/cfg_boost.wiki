@@ -184,4 +184,4 @@ Content : mod mobile_only
 ```
 
 ## :seven: Customization
-Ready to customize? [See here]()
+Ready to customize? [See here](Customization)
