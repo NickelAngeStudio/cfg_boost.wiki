@@ -95,8 +95,22 @@ then add this to your `src/lib.rs` and/or `src/main.rs`
 #![cfg_attr(docsrs, feature(doc_cfg))]
 ```
 
-### How to preview them
+### Preview tags
+<ins>**Wait! I did that and them tags don't appear when I run `cargo doc`! Refund!**</ins>
 
+_**Bad news**... those can be previewed only on nightly toolchain (which [docs.rs](https://docs.rs/) uses) ..._
+
+_**Good news everyone!**_, you only need to install the nightly toolchain!
+```
+rustup install nightly
+```
+
+then run 
+```
+RUSTDOCFLAGS="--cfg docsrs" cargo +nightly doc --all-features
+```
+
+to view them tags in your generated doc locally.
 
 
 
