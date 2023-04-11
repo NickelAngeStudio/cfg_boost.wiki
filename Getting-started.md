@@ -5,14 +5,14 @@ cargo add cfg_boost
 ```
 
 ## <a name="setup">:two: Documentation dependency tags (optional)</a>
-To get them tags on [docs.rs](https://docs.rs/), you first need to copy-paste those at the end of your Cargo.toml:
+To get them tags on [docs.rs](https://docs.rs/), you first need to copy-paste those at the end of your `Cargo.toml`:
 ```
 [package.metadata.docs.rs]
 all-features = true
 rustdoc-args = ["--cfg", "docsrs"]
 ```
 
-then add this to your lib.rs and/or main.rs
+then add this to your `src/lib.rs` and/or `src/main.rs`
 ```
 #![cfg_attr(docsrs, feature(doc_cfg))]
 ```
