@@ -1,4 +1,4 @@
-## 1. Location
+## :one: Location
 Alias and custom type are defined in the [config.toml](https://doc.rust-lang.org/cargo/reference/config.html).<br>
 _**Not to be confused with Cargo.toml!**_
 
@@ -6,7 +6,7 @@ _**Not to be confused with Cargo.toml!**_
 It is highly recommended to use `.cargo/config.toml` at the root of your project since it is bundled with your package.<br>If the file is missing, create the `.cargo` folder at the root of your project then create a blank `config.toml` file containing : 
 > [env]<br><br>
 
-## 2. Alias
+## :two: Alias
 Alias are used as shortcut to simplify multiple configuration predicate.
 
 ### 2.1 Syntax
@@ -29,7 +29,7 @@ If you wanted to define something that (target x86_64 architecture, with sse4.2 
 ### 2.3 Warning
 Do NOT put aliases in aliases value. The result might be unexpected or an infinite loop.
 
-## 3. Predicate
+## :three: Predicate
 Custom predicate are used to define new compilation condition. Rust contains multiple predefined predicate like [target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch), [target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os), [Features](https://doc.rust-lang.org/cargo/reference/features.html#features), etc... Those default predicate are already taken in charge by default by cfg_boost.
 
 If you wanted to create a new one, for example to target different console platform, you could use your own `platform` predicate like `#[cfg(platform = "ibox")]`.
@@ -76,7 +76,7 @@ Once added, we could use our new predicate target `ibox` only :
 > &ensp;&ensp;&ensp;&ensp;println!("iBox exclusive!");<br>
 > }
 
-## 4. Default config.toml
+## :four: Default config.toml
 This would be the content of `.cargo/config.toml` for default aliases and predicates (example only) : 
 > [env]<br>
 > #Default `cfg_boost` aliases<br>
