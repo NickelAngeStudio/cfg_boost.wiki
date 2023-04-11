@@ -14,7 +14,7 @@
 <br>
 
 #### :crossed_swords: Knight
-> [Get dubbed! Be the first Sir of NickelAngeStudio!](https://github.com/sponsors/NickelAngeStudio)
+> [Get dubbed! Be the first Knight of NickelAngeStudio!](https://github.com/sponsors/NickelAngeStudio)
 <br>
 <br>
 
