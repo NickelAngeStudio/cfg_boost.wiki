@@ -96,7 +96,7 @@ Below is the list of predefined aliases with their respective value.
 | **at**    | _[target_has_atomic](https://doc.rust-lang.org/reference/conditional-compilation.html#target_has_atomic)_    | Option set for each bit width that the target supports atomic loads, stores, and compare-and-swap operations. | 64:at<br>ptr:at |
 | **ft**    | _[feature](https://doc.rust-lang.org/cargo/reference/features.html)_              | Mechanism to express [conditional compilation](https://doc.rust-lang.org/reference/conditional-compilation.html) and [optional dependencies](https://doc.rust-lang.org/cargo/reference/features.html#optional-dependencies). | webp:ft<br>std:ft |
 | **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_                | Option set depending on the panic strategy. | abort:pn<br>unwind:pn |
-| **_**         | _n/a_  | Wildcard is used to write value as is. | windows:_ <br>unix:_ |
+| **_**         | _n/a_  | Wildcard is used to write value as is.<br>Ex. : `windows:_` become `#[cfg(windows)]`  | windows:_ <br>unix:_ |
 
 You can also define your own predicates. [See here](TODO_LINK)
 
