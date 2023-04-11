@@ -1,7 +1,7 @@
 ## :one: Arm documentation behavior
 By default, **ALL** arms let `cargo doc` document their content when `doc` is not defined in arm.<br>
 
-That mean that same name item in declaration will create a panic! conflict during documentation.
+**That mean that same name item in declaration will create a panic! conflict during documentation.**
 ```
 // This will conflict 
 target_cfg!{
