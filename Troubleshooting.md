@@ -1,6 +1,7 @@
 [1. Rust-analyzer panic when using custom aliases and/or types.](#ra_panic_cs)<br>
 [2. Inactive code isn't grayed out.](#inactive_code)<br>
 [3. Error `proc macro cfg_target not expanded: no proc macro dylib present`.](#dylib)<br>
+[4. Dependency tags don't appear when I run `cargo doc`](#dep_tag)<br>
 
 
 #### <a name="ra_panic_cs">1. Rust-analyzer panic when using custom aliases and/or types.</a>
@@ -30,5 +31,11 @@ test_cfg!{
 #### <a name="dylib">3. Error `proc macro cfg_target not expanded: no proc macro dylib present`</a>
 
 * Usually happens when adding custom aliases and/or types and rust-analyzer failed to reload the [env] variables. The fastest way to fix it is to use rust-analyzer `Reload Workspace` function.
+
+***
+
+#### <a name="dep_tag">4. Dependency tags don't appear when I run `cargo doc`</a>
+
+* [Solution right here](Documentation#preview-tags)
 
 
