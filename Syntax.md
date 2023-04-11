@@ -1,3 +1,5 @@
+[Simplified](#one-simplified)&nbsp;&nbsp;[Macros](#three-macros)
+
 cfg_boost supports a new simplified syntax and the Rust cfg syntax (also known as legacy syntax in cfg_boost).
 
 ## :one: Simplified
