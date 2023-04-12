@@ -12,3 +12,12 @@
 | **ft**    | _[feature](https://doc.rust-lang.org/cargo/reference/features.html)_            |  | **debug**    | _debug_assertions:__                |
 | **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_              |  | **desktop** | _linux:os \| windows:_ \| macos:os_ |
 | **_**         | _n/a_  | | **mobile** | _android:os \| ios:os_              |
+
+config.toml
+```
+# Custom alias
+cfg_boost-{alias_name} = { value = "{alias_value}", force = false }
+# Custom predicate
+cfg_boost_predicate-{shortcut} = { value = "{predicate_name} = \"{}\"", force = true }
+
+```
