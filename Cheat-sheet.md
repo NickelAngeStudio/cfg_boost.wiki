@@ -1,3 +1,25 @@
+```
+// Item declaration macro target_cfg!
+target_cfg!{
+    !? alias* (| &)? !? value:pred* => {},+
+    #[cfg(legacy_syntax)] => {},+
+}
+
+// Inside function macro match_cfg!
+match_cfg!{
+    !? alias* (| &)? !? value:pred* => {},+
+    #[cfg(legacy_syntax)] => {},+
+    _ => {}+?     // Mandatory wildcard arm
+};?
+
+// Item declaration attribute macro meta_cfg
+#[meta_cfg(!? alias* (| &)? !? value:pred*)]
+item
+ 
+#[meta_cfg(#[cfg(legacy_syntax)])]
+item
+```
+
 | Predicate | Target                  | | Alias | value |
 |-----------|------------------------|-|-------------|----------|
 | **ar**    | _[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)_         | | **linux**   | _linux:os_                          |
