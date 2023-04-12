@@ -18,6 +18,8 @@ target_cfg!{
 }
 ```
 
+
+
 ## match_cfg!
 
 ### Function body
@@ -77,6 +79,18 @@ const os_name : &str = match_cfg! {
 	windows => "windows",
 	_ => "unknown",
 };
+```
+
+### Debug and not debug
+match_cfg! wildcard arm is always not() the others.
+```
+// Get if is debug on runtime
+fn is_debug() -> bool{
+     match_cfg!{
+        debug => true,
+        _ => false,
+     }
+}
 ```
 
 ## meta_cfg
