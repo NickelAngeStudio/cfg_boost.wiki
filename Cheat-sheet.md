@@ -35,7 +35,7 @@ item
 | **at**    | _[target_has_atomic](https://doc.rust-lang.org/reference/conditional-compilation.html#target_has_atomic)_   | | **test**    | _test:__                            |
 | **ft**    | _[feature](https://doc.rust-lang.org/cargo/reference/features.html)_            |  | **debug**    | _debug_assertions:__                |
 | **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_              |  | **desktop** | _linux:os \| windows:_ \| macos:os_ |
-| **_**         | _n/a_  | | **mobile** | _android:os \| ios:os_              |
+| **_**         |   | | **mobile** | _android:os \| ios:os_              |
 
 ### `.cargo/config.toml`
 ```
