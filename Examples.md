@@ -4,6 +4,7 @@
 ## match_cfg!
 
 ### Return value
+match_cfg! can be used to return a different value according to cfg.
 ```
 fn os_name() -> String {
     match_cfg! {
