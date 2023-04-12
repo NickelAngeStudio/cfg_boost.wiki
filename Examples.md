@@ -40,6 +40,33 @@ target_cfg!{
 }
 ```
 
+### Implementation
+target_cfg! can be use in item implementation.
+```
+struct MyStruct{
+   ...
+}
+
+impl MyStruct {
+    target_cfg!{
+        linux => {
+           /// Linux version of MyStruct::new()
+           pub fn new() -> MyStruct {
+             ....
+           }
+
+        },
+        windows => {
+           /// Windows version of MyStruct::new()
+           pub fn new() -> MyStruct {
+             ....
+           }
+        },
+    }
+}
+
+```
+
 
 
 ## match_cfg!
