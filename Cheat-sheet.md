@@ -13,7 +13,7 @@
 | **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_              |  | **desktop** | _linux:os \| windows:_ \| macos:os_ |
 | **_**         | _n/a_  | | **mobile** | _android:os \| ios:os_              |
 
-config.toml
+### config.toml
 ```
 [env]
 # Custom alias
