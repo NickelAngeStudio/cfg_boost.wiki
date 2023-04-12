@@ -3,6 +3,23 @@
 
 ## match_cfg!
 
+### Function body
+match_cfg! can be used for different function body according to configuration.
+```
+fn transform() {
+    match_cfg! {
+	linux => {
+           // Transform code for linux here
+           ...
+        },
+	windows => {
+           // Transform code for windows here
+           ...
+        },
+	_ => todo()!, // Will panic! with not implemented
+    }
+}
+```
 ### Variable value
 match_cfg! can be used for different variable value according to configuration.
 ```
