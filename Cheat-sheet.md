@@ -25,4 +25,6 @@ cfg_boost_predicate-{shortcut} = { value = "{predicate_name} = \"{}\"", force = 
 # Disable auto doc
 cfg_boost_autodoc = { value = "false" }
 
+# Ignore modifiers at release
+cfg_boost_release_modifier_behaviour = { value = "ignore" }
 ```
