@@ -1,5 +1,22 @@
 ## target_cfg!
 
+### Multiple item in one arm
+target_cfg! can contain multiple items in one arm.
+```
+target_cfg!{
+    linux => {
+        mod linux_only;
+
+        pub fn for_linux_only(){
+          ...
+        }
+
+        struct MyLinuxStruct {
+           ...
+        }
+    },
+}
+```
 
 ## match_cfg!
 
