@@ -3,6 +3,16 @@
 
 ## match_cfg!
 
+### Parameter value
+match_cfg! can be used for different parameter value according to configuration.
+```
+let foo = String::from(match_cfg! {
+	linux => "linux",
+	windows => "windows",
+	_ => "unknown",
+});
+```
+
 ### Return value
 match_cfg! can be used to return a different value according to configuration.
 ```
