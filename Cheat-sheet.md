@@ -7,11 +7,13 @@ target_cfg!{
 ```
 **Inside function `match_cfg!` syntax**
 ```
-match_cfg!{
-    !? alias* (| &)? !? value:pred* => {},+
-    #[cfg(legacy_syntax)] => {},+
-    _ => {}+?     // Mandatory wildcard arm
-};?
+fn fn_name() {
+    match_cfg!{
+        !? alias* (| &)? !? value:pred* => {},+
+        #[cfg(legacy_syntax)] => {},+
+        _ => {}+?     // Mandatory wildcard arm
+    };?
+}
 ```
 **Item declaration attribute `meta_cfg` syntax**
 ```
