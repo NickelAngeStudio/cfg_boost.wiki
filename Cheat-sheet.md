@@ -18,8 +18,10 @@ config.toml
 [env]
 # Custom alias
 cfg_boost-{alias_name} = { value = "{alias_value}", force = false }
+
 # Custom predicate
 cfg_boost_predicate-{shortcut} = { value = "{predicate_name} = \"{}\"", force = true }
+
 # Disable auto doc
 cfg_boost_autodoc = { value = "false" }
 
