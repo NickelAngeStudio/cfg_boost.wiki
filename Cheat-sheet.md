@@ -1,1 +1,14 @@
-d
+| Predicate | Target                  | | Alias | value |
+|-----------|------------------------|-|-------------|----------|
+| **ar**    | _[target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch)_         | | **linux**   | _linux:os_                          |
+| **tf**    | _[target_feature](https://doc.rust-lang.org/reference/conditional-compilation.html#target_feature)_    | |  **unix**    | _unix:__                            |
+| **os**    | _[target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os)_           | | **windows** | _windows:__                         |
+| **fm**    | _[target_family](https://doc.rust-lang.org/reference/conditional-compilation.html#target_family)_     |   | **macos**   | _macos:os_                          |
+| **ev**    | _[target_env](https://doc.rust-lang.org/reference/conditional-compilation.html#target_env)_          | | **android** | _android:os_                        |
+| **ed**    | _[target_endian](https://doc.rust-lang.org/reference/conditional-compilation.html#target_endian)_     |   | **ios**     | _ios:os_                            |
+| **pw**    | _[target_pointer_width](https://doc.rust-lang.org/reference/conditional-compilation.html#target_pointer_width)_ | | **wasm**    | _wasm:__                            |
+| **vn**    | _[target_vendor](https://doc.rust-lang.org/reference/conditional-compilation.html#target_vendor)_      |  | **doc**     | _doc:__                             |
+| **at**    | _[target_has_atomic](https://doc.rust-lang.org/reference/conditional-compilation.html#target_has_atomic)_   | | **test**    | _test:__                            |
+| **ft**    | _[feature](https://doc.rust-lang.org/cargo/reference/features.html)_            |  | **debug**    | _debug_assertions:__                |
+| **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_              |  | **desktop** | _linux:os \| windows:_ \| macos:os_ |
+| **_**         | _n/a_  | | **mobile** | _android:os \| ios:os_              |
