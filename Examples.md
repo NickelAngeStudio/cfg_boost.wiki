@@ -143,3 +143,16 @@ fn is_debug() -> bool{
 ```
 
 ## meta_cfg
+
+### Wrap existing #[cfg()]
+You can wrap your previous #[cfg()] to generate doc and dependency tags.
+**Before**
+```
+#[cfg(windows)]
+mod winmod;
+```
+**After**
+```
+#[meta_cfg(#[cfg(windows)])]
+mod winmod;
+```
