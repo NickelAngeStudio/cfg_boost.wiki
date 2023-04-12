@@ -37,8 +37,6 @@ target_cfg!{
           ... code that doesn't use sse4.1 ...
         }
      },
-
-
 }
 ```
 
