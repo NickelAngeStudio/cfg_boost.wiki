@@ -3,10 +3,20 @@
 
 ## match_cfg!
 
+### Variable value
+match_cfg! can be used for different variable value according to configuration.
+```
+let os_name = match_cfg! {
+	linux => "linux",
+	windows => "windows",
+	_ => "unknown",
+}; // Must not forget `;`
+```
+
 ### Parameter value
 match_cfg! can be used for different parameter value according to configuration.
 ```
-let foo = String::from(match_cfg! {
+let os_name = String::from(match_cfg! {
 	linux => "linux",
 	windows => "windows",
 	_ => "unknown",
