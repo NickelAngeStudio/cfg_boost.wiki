@@ -1,11 +1,11 @@
-**Item declaration macro target_cfg! syntax**
+**Item declaration `target_cfg!` syntax**
 ```
 target_cfg!{
     !? alias* (| &)? !? value:pred* => {},+
     #[cfg(legacy_syntax)] => {},+
 }
 ```
-**Inside function macro match_cfg! syntax**
+**Inside function `match_cfg!` syntax**
 ```
 match_cfg!{
     !? alias* (| &)? !? value:pred* => {},+
@@ -13,7 +13,7 @@ match_cfg!{
     _ => {}+?     // Mandatory wildcard arm
 };?
 ```
-**Item declaration attribute macro meta_cfg syntax**
+**Item declaration attribute `meta_cfg` syntax**
 ```
 #[meta_cfg(!? alias* (| &)? !? value:pred*)]
 item
