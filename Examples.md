@@ -145,7 +145,7 @@ fn is_debug() -> bool{
 ## meta_cfg
 
 ### Wrap existing #[cfg()]
-You can wrap your previous #[cfg()] to generate doc and dependency tags.
+You can wrap your previous #[cfg()] to generate doc and dependency tags.<br>
 **Before**
 ```
 #[cfg(windows)]
