@@ -37,6 +37,12 @@ item
 | **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_              |  | **desktop** | _linux:os \| windows:_ \| macos:os_ |
 | **_**         |   | | **mobile** | _android:os \| ios:os_              |
 
+| Modifiers | Description |
+|-|-|
+| **+**| Activate an arm |
+| **-** | Deactivate an arm |
+| **@** | Make arm panic! with arm details |
+
 ### `.cargo/config.toml`
 ```
 [env]
