@@ -46,7 +46,7 @@ If you wanted to create a new one, for example to target different console platf
 
 ### Syntax
 To add a new custom predicate, enter a new line in `config.toml` according to this format :
-> cfg_boost_predicate-{shortcut} = { value = "{predicate_name} = \"{}\"", force = true }.
+> cfg_boost_predicate-{shortcut} = { value = "{predicate_name} = \"{}\"", force = true }
 
 Shortcut can be as along as you want and must not contain any special characters. All default predicate are 2 characters long by convention.
 You must remove the brackets {}. The `force` parameters will overwrite other definition of that alias if `true`. The `predicate_name` must be proceeded by the equality `=` then brackets `{}` between escape characters `\"`.
