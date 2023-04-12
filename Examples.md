@@ -18,6 +18,30 @@ target_cfg!{
 }
 ```
 
+### Adding to existing code
+Since target_cfg! activate any matching arm, you can use it to add some feature to existing code.
+```
+target_cfg!{
+     linux => {
+        struct MyLinuxStruct {
+
+        }
+     },
+     linux & sse4.1:tf => {
+        impl MyLinuxStruct {
+          ... code that use sse4.1 ...
+        }
+     },
+     linux & !sse4.1:tf => {
+        impl MyLinuxStruct {
+          ... code that doesn't use sse4.1 ...
+        }
+     },
+
+
+}
+```
+
 
 
 ## match_cfg!
