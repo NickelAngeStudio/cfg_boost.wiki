@@ -114,7 +114,7 @@ then run
 RUSTDOCFLAGS="--cfg docsrs" cargo +nightly doc --all-features
 ```
 
-to view them tags locally.
+to view tags locally.
 
 
 
