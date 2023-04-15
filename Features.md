@@ -78,7 +78,7 @@ Want those dependency tag without the extra meta code? [Click here to see how](D
 
 
 ## 6. Aliases
-cfg_boost contains 11 aliases to simplify long conditional configuration. [See the list here](TODO_LINK)
+cfg_boost contains 11 aliases to simplify long conditional configuration. [See the list here](Syntax#5-aliases)
 
 >This
 >```
@@ -90,7 +90,7 @@ cfg_boost contains 11 aliases to simplify long conditional configuration. [See t
 >```
 
 ## 7. Customizable
-Create your own aliases! [See here!](TODO_LINK)
+Create your own aliases! [See here!](Customization#2-alias)
 
 >This
 >```
@@ -110,10 +110,10 @@ cfg_boost only uses stable features thus can be compile via the Rust stable tool
 ## 10. And more! 
 * Integration tested! [![cfg_boost-integration](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-integration.yml/badge.svg)](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-integration.yml) 
 * Stress tested! [![cfg_boost-stress](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-stress.yml/badge.svg)](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-stress.yml)
-* [Legacy syntax support.](Syntax)
-* [Customize your own predicates](TODO_LINK).
-* [Documentation friendly](TODO_LINK).
-* [Quickly activate/deactivate configuration for tests](TODO_LINK)
+* [Legacy syntax support.](Syntax#2-legacy)
+* [Customize your own predicates](Customization#3-predicate).
+* [Documentation friendly](Documentation).
+* [Quickly activate/deactivate configuration for tests](Syntax#6-modifiers)
 * Are you still reading this? [Get started and discover them all!](https://github.com/NickelAngeStudio/cfg_boost/wiki/Getting-started)
 
 
