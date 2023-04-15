@@ -84,7 +84,7 @@ target_cfg!{
 _**Make sure to revisit your generated documentation after disabling auto doc feature.**_
 
 ## 2. Dependency tags
-As seen in [features](Features#five-automatic-docsrs-dependency-tag), cfg_boost can generate those tags.
+As seen in [features](Features#5-automatic-docsrs-dependency-tag), cfg_boost can generate those tags.
 ![Tag](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/tag.png?raw=true)
 
 ### Enabling dependency tags
