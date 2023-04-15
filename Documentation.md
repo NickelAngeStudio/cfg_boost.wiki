@@ -1,9 +1,9 @@
-[1. Arm documentation behavior](#one-arm-documentation-behavior)<br>
-[2. Dependency tags](#two-dependency-tags)<br>
+[1. Arm documentation behavior](#1-arm-documentation-behavior)<br>
+[2. Dependency tags](#2-dependency-tags)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Enabling dependency tags](#enabling-dependency-tags)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Preview tags](#preview-tags)
 
-## :one: Arm documentation behavior
+## 1. Arm documentation behavior
 By default, **ALL** arms let `cargo doc` document their content when `doc` is not defined in arm.<br>
 
 **That mean that items with the same name in declaration will create a panic! conflict during documentation.**
@@ -83,7 +83,7 @@ target_cfg!{
 
 _**Make sure to revisit your generated documentation after disabling auto doc feature.**_
 
-## :two: Dependency tags
+## 2. Dependency tags
 As seen in [features](Features#five-automatic-docsrs-dependency-tag), cfg_boost can generate those tags.
 ![Tag](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/tag.png?raw=true)
 
