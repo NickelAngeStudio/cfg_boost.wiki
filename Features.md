@@ -9,7 +9,7 @@
 [9. Stable toolchain compatibility](#nine-stable-toolchain-compatibility)<br>
 [10. And more!](#keycap_ten-and-more)
 
-## :one: Simplified syntax
+## 1. Simplified syntax
 cfg_boost uses a simplified predicate syntax with `! (not)`, `& (and)`, `| (or)` and parenthesis.
 
 >This
@@ -21,7 +21,7 @@ cfg_boost uses a simplified predicate syntax with `! (not)`, `& (and)`, `| (or)`
 >!vulkan:ft & (windows:os | android:os)
 >```
 
-## :two: Arm-like matching system.
+## 2. Arm-like matching system.
 cfg_boost proc macro uses pattern syntax similar to Rust [match](https://doc.rust-lang.org/rust-by-example/flow_control/match.html).
 
 ```
@@ -45,7 +45,7 @@ pub fn foo() -> usize {
 }
 ```
 
-## :three: Multiple items per arm
+## 3. Multiple items per arm
 
 No need to repeat yourself, you can pack an arm as much as you want.
 ```
@@ -66,18 +66,18 @@ target_cfg!{
 }
 ```
 
-## :four: Performance
+## 4. Performance
 :heavy_check_mark: No runtime cost, everything is handled during compilation.
 
 :hourglass: Minimal compilation overhead.
 >[![cfg_boost-performance](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-performance.yml/badge.svg)](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-performance.yml)
 
-## :five: Automatic docs.rs dependency tag
+## 5. Automatic docs.rs dependency tag
 Want those dependency tag without the extra meta code? [Click here to see how](Documentation)
 ![Tag](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/tag.png?raw=true)
 
 
-## :six: Aliases
+## 6. Aliases
 cfg_boost contains 11 aliases to simplify long conditional configuration. [See the list here](TODO_LINK)
 
 >This
@@ -89,7 +89,7 @@ cfg_boost contains 11 aliases to simplify long conditional configuration. [See t
 >desktop
 >```
 
-## :seven: Customizable
+## 7. Customizable
 Create your own aliases! [See here!](TODO_LINK)
 
 >This
@@ -101,13 +101,13 @@ Create your own aliases! [See here!](TODO_LINK)
 >unix32
 >```
 
-## :eight: Syntax verification
+## 8. Syntax verification
 Syntax is verified and error are reported.
 
-## :nine: Stable toolchain compatibility
+## 9. Stable toolchain compatibility
 cfg_boost only uses stable features thus can be compile via the Rust stable toolchain.
 
-## :keycap_ten: And more!
+## 10+ 
 * Integration tested! [![cfg_boost-integration](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-integration.yml/badge.svg)](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-integration.yml) 
 * Stress tested! [![cfg_boost-stress](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-stress.yml/badge.svg)](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-stress.yml)
 * [Legacy syntax support.](Syntax)
