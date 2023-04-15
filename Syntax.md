@@ -1,16 +1,16 @@
-[1. Simplified syntax](#one-simplified)<br>
-[2. Legacy syntax](#two-legacy)<br>
-[3. Macros](#three-macros)<br>
+[1. Simplified syntax](1-simplified)<br>
+[2. Legacy syntax](2-legacy)<br>
+[3. Macros](3-macros)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[target_cfg!](#target_cfg)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[match_cfg!](#match_cfg)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[meta_cfg](#meta_cfg)<br>
-[4. Predicates](#four-predicates)<br>
-[5. Aliases](#five-aliases)<br>
-[6. Modifiers](#six-modifiers)<br>
+[4. Predicates](4-predicates)<br>
+[5. Aliases](5-aliases)<br>
+[6. Modifiers](6-modifiers)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Activate (+)](#activate-)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Deactivate (-)](#deactivate--)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Panic (@)](#panic-)<br>
-[7. Customization](#seven-customization)
+[7. Customization](7-customization)
 
 ## 1. Simplified
 Simplified syntax uses aliases and predicates separated by `&` and `|` instead of `all()` and `any()`. Negation is done via `!` instead of `not()`. You can also group them with parenthesis `()`.
