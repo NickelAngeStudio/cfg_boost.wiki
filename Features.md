@@ -78,7 +78,7 @@ Want those dependency tag without the extra meta code? [Click here to see how](D
 
 
 ## 6. Aliases
-cfg_boost contains 11 aliases to simplify long conditional configuration. [See the list here](Syntax#5-aliases)
+cfg_boost contains 12 aliases to simplify long conditional configuration. [See the list here](Syntax#5-aliases)
 
 >This
 >```
