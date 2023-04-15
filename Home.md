@@ -3,28 +3,25 @@
 Revamped syntax and macros to easily manage all #[cfg] parameters in one package.
 
 ### [1. Features](Features)
-> Show me what you got!
+> What it offer you.
 
 ### [2. Getting started](Getting-started)
-> Show me how to get it!
+> How to get it.
 
 ### [3. Syntax](Syntax)
-> Show me how it work!
+> How it works.
 
 ### [4. Customization](Customization)
-> Show me how to make it mine!
+> How to customize it.
 
 ### [5. Documentation](Documentation)
-> Show me the papers!
+> How to elevate documentation.
 
 ### [6. Examples](Examples)
-> Show me them examples!
+> Use cases.
 
 ### [7. Cheat sheet](Cheat-sheet)
-> Show me how to cheat!
+> Shortcut.
 
 ### [8. Troubleshooting](Troubleshooting)
-> Help me, maybe!
-
-### [9. Discussion](https://github.com/NickelAngeStudio/cfg_boost/discussions)
-> Answer me!... please...
+> Error and answers.
