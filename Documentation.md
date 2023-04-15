@@ -85,10 +85,9 @@ _**Make sure to revisit your generated documentation after disabling auto doc fe
 
 ## 2. Dependency tags
 As seen in [features](Features#5-automatic-docsrs-dependency-tag), cfg_boost can generate those tags.
-![Tag](https://github.com/NickelAngeStudio/cfg_boost/blob/main/img/tag.png?raw=true)
 
 ### Enabling dependency tags
-To get them tags on [docs.rs](https://docs.rs/), you first need to copy-paste those at the end of your `Cargo.toml`:
+To get those tags on [docs.rs](https://docs.rs/), you first need to copy-paste those at the end of your `Cargo.toml`:
 ```
 [package.metadata.docs.rs]
 all-features = true
@@ -101,7 +100,7 @@ then add this to your `src/lib.rs` and/or `src/main.rs`
 ```
 
 ### Preview tags
-<ins>**Wait! I did those steps and them tags don't appear when I run `cargo doc`! Refund!**</ins>
+<ins>**Wait! I did those steps and them tags don't appear when I run `cargo doc`!**</ins>
 
 _**Bad news**... those can be previewed only on nightly toolchain (which [docs.rs](https://docs.rs/) uses) ..._
 
