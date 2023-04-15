@@ -3,7 +3,7 @@
 Revamped syntax and macros to easily manage all #[cfg] parameters in one package.
 
 ### [1. Features](Features)
-> Show me what make it unique.
+> Show me what `cfg_boost` offer me and why I should care.
 
 ### [2. Getting started](Getting-started)
 > Show me how to get and setup it.
