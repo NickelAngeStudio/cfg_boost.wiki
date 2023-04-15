@@ -6,7 +6,7 @@ Revamped syntax and macros to easily manage all #[cfg] parameters in one package
 > Show me what `cfg_boost` offer me.
 
 ### [2. Getting started](Getting-started)
-> Show me how to get and setup it.
+> Show me how to get started with it.
 
 ### [3. Syntax](Syntax)
 > Show me how to use it.
