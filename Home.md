@@ -24,4 +24,4 @@ Revamped syntax and macros to easily manage all #[cfg] parameters in one package
 > Show me syntax and options in a compact template.
 
 ### [8. Troubleshooting](Troubleshooting)
-> Error and answers.
+> I got an error. Show me the answers.
