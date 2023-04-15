@@ -110,7 +110,7 @@ Below is the list of predefined aliases with their respective value.
 | **pn**    | _[panic](https://doc.rust-lang.org/reference/conditional-compilation.html#panic)_                | Option set depending on the panic strategy. | abort:pn<br>unwind:pn |
 | **_**         | _n/a_  | Wildcard is used to write value as is.<br>Ex. : `windows:_` become `#[cfg(windows)]`  | windows:_ <br>unix:_ |
 
-You can also define your own predicates. [See here](Customization#three-predicate)
+You can also define your own predicates. [See here](Customization#3-predicate)
 
 ## 5. Aliases
 Below is the list of predefined aliases with their respective value.
@@ -129,7 +129,7 @@ Below is the list of predefined aliases with their respective value.
 | **desktop** | _linux:os \| windows:_ \| macos:os_ |
 | **mobile**  | _android:os \| ios:os_              |
 
-You can also define your own aliases. [See here](Customization#two-alias)
+You can also define your own aliases. [See here](Customization#2-alias)
 
 ## 6. Modifiers
 cfg_boost provides 3 arm modifier that must be written as the first character of an arm. They are used for debug testing and will panic! on release compilation. 
