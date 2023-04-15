@@ -1,4 +1,4 @@
-### If your problem isn't answered here, feel free to [discuss about it here](https://github.com/NickelAngeStudio/cfg_boost/discussions).
+### If your problem isn't answered here, feel free to [discuss about it here](https://github.com/NickelAngeStudio/cfg_boost/discussions/136).
 
 [1. Rust-analyzer panic when using custom aliases and/or types.](#ra_panic_cs)<br>
 [2. Inactive code isn't grayed out.](#inactive_code)<br>
