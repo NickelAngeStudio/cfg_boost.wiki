@@ -1,14 +1,14 @@
-[1. Location](#one-location)<br>
-[2. Alias](#two-alias)<br>
+[1. Location](#1-location)<br>
+[2. Alias](#2-alias)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Syntax](#syntax)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Examples](#examples)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Warning](#warning)<br>
-[3. Predicate](#three-predicate)<br>
+[3. Predicate](#3-predicate)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Syntax](#syntax-1)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Examples](#examples-1)<br>
-[4. Default config.toml](#four-default-configtoml)
+[4. Default config.toml](#4-default-configtoml)
 
-## :one: Location
+## 1. Location
 Alias and custom type are defined in the [config.toml](https://doc.rust-lang.org/cargo/reference/config.html).<br>
 _**Not to be confused with Cargo.toml!**_
 
@@ -16,7 +16,7 @@ _**Not to be confused with Cargo.toml!**_
 It is highly recommended to use `.cargo/config.toml` at the root of your project since it is bundled with your package.<br>If the file is missing, create the `.cargo` folder at the root of your project then create a blank `config.toml` file containing : 
 > [env]<br><br>
 
-## :two: Alias
+## 2. Alias
 Alias are used as shortcut to simplify multiple configuration predicate.
 
 ### Syntax
@@ -39,7 +39,7 @@ If you wanted to define something that (target x86_64 architecture, with sse4.2 
 ### Warning
 Do NOT put aliases in aliases value. The result might be unexpected or an infinite loop.
 
-## :three: Predicate
+## 3. Predicate
 Custom predicate are used to define new compilation condition. Rust contains multiple predefined predicate like [target_arch](https://doc.rust-lang.org/reference/conditional-compilation.html#target_arch), [target_os](https://doc.rust-lang.org/reference/conditional-compilation.html#target_os), [Features](https://doc.rust-lang.org/cargo/reference/features.html#features), etc... Those default predicate are already taken in charge by default by cfg_boost.
 
 If you wanted to create a new one, for example to target different console platform, you could use your own `platform` predicate like `#[cfg(platform = "ibox")]`.
@@ -86,7 +86,7 @@ Once added, we could use our new predicate target `ibox` only :
 > &ensp;&ensp;&ensp;&ensp;println!("iBox exclusive!");<br>
 > }
 
-## :four: Default config.toml
+## 4. Default config.toml
 This would be the content of `.cargo/config.toml` for default aliases and predicates (example only) : 
 > [env]<br>
 > #Default `cfg_boost` aliases<br>
