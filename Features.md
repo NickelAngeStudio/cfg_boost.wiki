@@ -107,7 +107,7 @@ Syntax is verified and error are reported.
 ## 9. Stable toolchain compatibility
 cfg_boost only uses stable features thus can be compile via the Rust stable toolchain.
 
-## 10+ 
+## 10. And more! 
 * Integration tested! [![cfg_boost-integration](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-integration.yml/badge.svg)](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-integration.yml) 
 * Stress tested! [![cfg_boost-stress](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-stress.yml/badge.svg)](https://github.com/NickelAngeStudio/cfg_boost/actions/workflows/cfg_boost-stress.yml)
 * [Legacy syntax support.](Syntax)
