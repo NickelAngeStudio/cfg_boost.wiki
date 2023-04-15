@@ -1,8 +1,9 @@
+## If your problem isn't answered here, feel free to [discuss about it here](https://github.com/NickelAngeStudio/cfg_boost/discussions).
+
 [1. Rust-analyzer panic when using custom aliases and/or types.](#ra_panic_cs)<br>
 [2. Inactive code isn't grayed out.](#inactive_code)<br>
 [3. Error `proc macro cfg_target not expanded: no proc macro dylib present`.](#dylib)<br>
 [4. Dependency tags don't appear when I run `cargo doc`](#dep_tag)<br>
-
 
 #### <a name="ra_panic_cs">1. Rust-analyzer panic when using custom aliases and/or types.</a>
 
